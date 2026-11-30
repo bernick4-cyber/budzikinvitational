@@ -1,28 +1,27 @@
-BUDZIK INVITATIONAL — WEEK 9 ANALYTICS UPDATE
+BUDZIK INVITATIONAL — WEEK 11 UPDATE
 
-1. Download and extract this ZIP.
-2. Open index.html to preview the entire site locally.
-3. In bernick4-cyber/budzikinvitational, choose Add file > Upload files.
-4. Upload the extracted contents to the repository root and commit the update.
-   Replace files with the same names. Upload checks as a folder if desired.
-   Do not upload the ZIP itself or put the site inside another folder.
-5. GitHub Pages will publish from your existing configured branch.
+1. Extract this ZIP and open index.html to preview the website.
+2. Open your existing bernick4-cyber/budzikinvitational GitHub repository.
+3. Add file > Upload files. Upload the extracted contents to the repository
+   root and replace matching files. Do not upload the ZIP itself.
+4. Commit the changes. Your existing GitHub Pages/Streamlit setup can then
+   use the updated files. Streamlit main file remains app.py.
 
-Required changed/new website files:
-  index.html, bundle.js, style.css, history.json
-Editable source and support files:
-  app.js, core.js, analytics.js, analytics-ui.js, index.template.html,
-  build.py, package.json, README.md, checks/analytics.test.mjs
+IMPORTANT CHANGED FILES
+history.json, index.html, bundle.js, analytics.js, analytics-ui.js, app.js
+The ZIP also includes the supporting source, CSS, Streamlit launcher and
+requirements so it can be used as a complete website package.
 
-All Weeks 1–9 results are included. FLEX combines both FLEX starting slots
-and is excluded from the RB, WR and TE totals.
+DATA COVERAGE
+Team results: Weeks 1–11, 66 matchups. All 12 records match supplied Yahoo
+records. Renamed teams mapped by Yahoo team ID.
+Remaining schedule: Weeks 12–14, 18 matchups.
+Position averages and trade player samples: Weeks 1–9 only. FLEX separate.
+No Week 10–11 player scores or position totals were invented.
 
-Trade pools start with Week 9 starters, not complete current rosters.
-Add bench/replacement players and edit expected PPG. Player defaults are
-observed-start averages, including zeros, not rest-of-season forecasts.
+PLAYOFF RULES
+Saved league qualification rules remain in use, pending confirmation of
+current Yahoo settings. Championship rounds/reseeding remain labeled
+assumptions. No current Yahoo settings were supplied with these results.
 
-Simulation uses the existing Weeks 10–14 fantasy schedule and saved
-qualification rules. Championship estimates assume three single-week
-rounds in Weeks 15–17 with reseeding. See the model notes in the app.
-
-This package prepares the update; it does not itself publish to GitHub.
+This package does not itself publish to GitHub or restart Streamlit.

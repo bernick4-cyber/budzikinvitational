@@ -13753,11 +13753,14 @@
         {
           "team_id": "5",
           "manager": "Josh",
-          "team_name": "Phony Handshakes",
+          "team_name": "Dancing Doodles",
           "moves": 8,
           "waiver_priority": 3,
           "trades": null,
-          "division": "Division 3"
+          "division": "Division 3",
+          "previous_team_names": [
+            "Phony Handshakes"
+          ]
         },
         {
           "team_id": "6",
@@ -13780,20 +13783,26 @@
         {
           "team_id": "8",
           "manager": "Ryan",
-          "team_name": "The Blockheads Marching",
+          "team_name": "Barking Bulldawgs",
           "moves": 7,
           "waiver_priority": 11,
           "trades": null,
-          "division": "Division 2"
+          "division": "Division 2",
+          "previous_team_names": [
+            "The Blockheads Marching"
+          ]
         },
         {
           "team_id": "9",
           "manager": "Mike",
-          "team_name": "Blocking March heads",
+          "team_name": "The Downfall",
           "moves": 4,
           "waiver_priority": 9,
           "trades": null,
-          "division": "Division 1"
+          "division": "Division 1",
+          "previous_team_names": [
+            "Blocking March heads"
+          ]
         },
         {
           "team_id": "10",
@@ -13824,20 +13833,6 @@
         }
       ],
       "games": [
-        {
-          "rivalry_week": true,
-          "source_week_marker": "*",
-          "week": 1,
-          "team_id": "5",
-          "opponent_id": "11",
-          "score": 108.95,
-          "opponent_score": 101.7,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "11"
-          ]
-        },
         {
           "rivalry_week": true,
           "source_week_marker": "*",
@@ -13898,6 +13893,20 @@
           "rivalry_week": true,
           "source_week_marker": "*",
           "week": 1,
+          "team_id": "5",
+          "opponent_id": "11",
+          "score": 108.95,
+          "opponent_score": 101.7,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "11"
+          ]
+        },
+        {
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "week": 1,
           "team_id": "8",
           "opponent_id": "10",
           "score": 137.4,
@@ -13906,34 +13915,6 @@
           "confirmed_by_team_ids": [
             "8",
             "10"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 2,
-          "team_id": "8",
-          "opponent_id": "9",
-          "score": 88.4,
-          "opponent_score": 182.65,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "8",
-            "9"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 2,
-          "team_id": "5",
-          "opponent_id": "6",
-          "score": 72.3,
-          "opponent_score": 68.0,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "6"
           ]
         },
         {
@@ -13968,6 +13949,20 @@
           "rivalry_week": false,
           "source_week_marker": "",
           "week": 2,
+          "team_id": "5",
+          "opponent_id": "6",
+          "score": 72.3,
+          "opponent_score": 68.0,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "6"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 2,
           "team_id": "7",
           "opponent_id": "10",
           "score": 125.8,
@@ -13982,6 +13977,20 @@
           "rivalry_week": false,
           "source_week_marker": "",
           "week": 2,
+          "team_id": "8",
+          "opponent_id": "9",
+          "score": 88.4,
+          "opponent_score": 182.65,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "8",
+            "9"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 2,
           "team_id": "11",
           "opponent_id": "12",
           "score": 168.65,
@@ -13990,20 +13999,6 @@
           "confirmed_by_team_ids": [
             "11",
             "12"
-          ]
-        },
-        {
-          "rivalry_week": true,
-          "source_week_marker": "*",
-          "week": 3,
-          "team_id": "5",
-          "opponent_id": "2",
-          "score": 148.7,
-          "opponent_score": 141.0,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "2"
           ]
         },
         {
@@ -14038,14 +14033,14 @@
           "rivalry_week": true,
           "source_week_marker": "*",
           "week": 3,
-          "team_id": "7",
-          "opponent_id": "11",
-          "score": 91.8,
-          "opponent_score": 102.25,
+          "team_id": "5",
+          "opponent_id": "2",
+          "score": 148.7,
+          "opponent_score": 141.0,
           "phase": "regular_season",
           "confirmed_by_team_ids": [
-            "7",
-            "11"
+            "5",
+            "2"
           ]
         },
         {
@@ -14066,6 +14061,20 @@
           "rivalry_week": true,
           "source_week_marker": "*",
           "week": 3,
+          "team_id": "7",
+          "opponent_id": "11",
+          "score": 91.8,
+          "opponent_score": 102.25,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "7",
+            "11"
+          ]
+        },
+        {
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "week": 3,
           "team_id": "9",
           "opponent_id": "12",
           "score": 127.5,
@@ -14074,20 +14083,6 @@
           "confirmed_by_team_ids": [
             "9",
             "12"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 4,
-          "team_id": "5",
-          "opponent_id": "1",
-          "score": 137.05,
-          "opponent_score": 118.5,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "1"
           ]
         },
         {
@@ -14136,6 +14131,20 @@
           "rivalry_week": false,
           "source_week_marker": "",
           "week": 4,
+          "team_id": "5",
+          "opponent_id": "1",
+          "score": 137.05,
+          "opponent_score": 118.5,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "1"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 4,
           "team_id": "6",
           "opponent_id": "11",
           "score": 129.55,
@@ -14158,34 +14167,6 @@
           "confirmed_by_team_ids": [
             "7",
             "9"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 5,
-          "team_id": "7",
-          "opponent_id": "4",
-          "score": 89.15,
-          "opponent_score": 113.05,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "7",
-            "4"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 5,
-          "team_id": "5",
-          "opponent_id": "12",
-          "score": 134.25,
-          "opponent_score": 120.25,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "12"
           ]
         },
         {
@@ -14234,6 +14215,34 @@
           "rivalry_week": false,
           "source_week_marker": "",
           "week": 5,
+          "team_id": "5",
+          "opponent_id": "12",
+          "score": 134.25,
+          "opponent_score": 120.25,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "12"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 5,
+          "team_id": "7",
+          "opponent_id": "4",
+          "score": 89.15,
+          "opponent_score": 113.05,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "7",
+            "4"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 5,
           "team_id": "9",
           "opponent_id": "10",
           "score": 143.8,
@@ -14242,20 +14251,6 @@
           "confirmed_by_team_ids": [
             "9",
             "10"
-          ]
-        },
-        {
-          "rivalry_week": true,
-          "source_week_marker": "*",
-          "week": 6,
-          "team_id": "5",
-          "opponent_id": "7",
-          "score": 136.2,
-          "opponent_score": 86.05,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "7"
           ]
         },
         {
@@ -14318,6 +14313,20 @@
           "rivalry_week": true,
           "source_week_marker": "*",
           "week": 6,
+          "team_id": "5",
+          "opponent_id": "7",
+          "score": 136.2,
+          "opponent_score": 86.05,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "7"
+          ]
+        },
+        {
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "week": 6,
           "team_id": "6",
           "opponent_id": "10",
           "score": 132.0,
@@ -14326,34 +14335,6 @@
           "confirmed_by_team_ids": [
             "6",
             "10"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 7,
-          "team_id": "6",
-          "opponent_id": "12",
-          "score": 110.05,
-          "opponent_score": 137.95,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "6",
-            "12"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 7,
-          "team_id": "5",
-          "opponent_id": "3",
-          "score": 124.25,
-          "opponent_score": 129.45,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "3"
           ]
         },
         {
@@ -14402,6 +14383,34 @@
           "rivalry_week": false,
           "source_week_marker": "",
           "week": 7,
+          "team_id": "5",
+          "opponent_id": "3",
+          "score": 124.25,
+          "opponent_score": 129.45,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "3"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 7,
+          "team_id": "6",
+          "opponent_id": "12",
+          "score": 110.05,
+          "opponent_score": 137.95,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "6",
+            "12"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 7,
           "team_id": "7",
           "opponent_id": "8",
           "score": 78.2,
@@ -14410,20 +14419,6 @@
           "confirmed_by_team_ids": [
             "7",
             "8"
-          ]
-        },
-        {
-          "rivalry_week": true,
-          "source_week_marker": "*",
-          "week": 8,
-          "team_id": "5",
-          "opponent_id": "11",
-          "score": 91.85,
-          "opponent_score": 83.2,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "11"
           ]
         },
         {
@@ -14486,6 +14481,20 @@
           "rivalry_week": true,
           "source_week_marker": "*",
           "week": 8,
+          "team_id": "5",
+          "opponent_id": "11",
+          "score": 91.85,
+          "opponent_score": 83.2,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "11"
+          ]
+        },
+        {
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "week": 8,
           "team_id": "8",
           "opponent_id": "10",
           "score": 157.3,
@@ -14494,34 +14503,6 @@
           "confirmed_by_team_ids": [
             "8",
             "10"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 9,
-          "team_id": "8",
-          "opponent_id": "1",
-          "score": 95.85,
-          "opponent_score": 87.3,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "8",
-            "1"
-          ]
-        },
-        {
-          "rivalry_week": false,
-          "source_week_marker": "",
-          "week": 9,
-          "team_id": "5",
-          "opponent_id": "9",
-          "score": 148.3,
-          "opponent_score": 172.95,
-          "phase": "regular_season",
-          "confirmed_by_team_ids": [
-            "5",
-            "9"
           ]
         },
         {
@@ -14570,6 +14551,34 @@
           "rivalry_week": false,
           "source_week_marker": "",
           "week": 9,
+          "team_id": "5",
+          "opponent_id": "9",
+          "score": 148.3,
+          "opponent_score": 172.95,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "9"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 9,
+          "team_id": "8",
+          "opponent_id": "1",
+          "score": 95.85,
+          "opponent_score": 87.3,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "8",
+            "1"
+          ]
+        },
+        {
+          "rivalry_week": false,
+          "source_week_marker": "",
+          "week": 9,
           "team_id": "10",
           "opponent_id": "12",
           "score": 98.65,
@@ -14579,23 +14588,165 @@
             "10",
             "12"
           ]
-        }
-      ],
-      "remaining_schedule": [
+        },
+        {
+          "week": 10,
+          "team_id": "1",
+          "opponent_id": "2",
+          "score": 169.15,
+          "opponent_score": 138.25,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "1",
+            "2"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 10,
+          "team_id": "3",
+          "opponent_id": "4",
+          "score": 103.7,
+          "opponent_score": 122.3,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "3",
+            "4"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
         {
           "week": 10,
           "team_id": "5",
           "opponent_id": "10",
-          "rivalry_week": false,
-          "source_week_marker": ""
+          "score": 97.75,
+          "opponent_score": 142.15,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "10"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 10,
+          "team_id": "6",
+          "opponent_id": "9",
+          "score": 88.7,
+          "opponent_score": 145.85,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "6",
+            "9"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 10,
+          "team_id": "7",
+          "opponent_id": "12",
+          "score": 112.4,
+          "opponent_score": 163.3,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "7",
+            "12"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 10,
+          "team_id": "8",
+          "opponent_id": "11",
+          "score": 107.1,
+          "opponent_score": 146.35,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "8",
+            "11"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 11,
+          "team_id": "1",
+          "opponent_id": "10",
+          "score": 161.25,
+          "opponent_score": 144.7,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "1",
+            "10"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 11,
+          "team_id": "2",
+          "opponent_id": "3",
+          "score": 89.0,
+          "opponent_score": 120.6,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "2",
+            "3"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
         },
         {
           "week": 11,
           "team_id": "5",
           "opponent_id": "4",
-          "rivalry_week": false,
-          "source_week_marker": ""
+          "score": 96.5,
+          "opponent_score": 93.9,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "4"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
         },
+        {
+          "week": 11,
+          "team_id": "6",
+          "opponent_id": "7",
+          "score": 92.35,
+          "opponent_score": 120.45,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "6",
+            "7"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 11,
+          "team_id": "8",
+          "opponent_id": "12",
+          "score": 104.55,
+          "opponent_score": 113.85,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "8",
+            "12"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        },
+        {
+          "week": 11,
+          "team_id": "9",
+          "opponent_id": "11",
+          "score": 155.85,
+          "opponent_score": 94.25,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "9",
+            "11"
+          ],
+          "source": "Yahoo final matchup results supplied November 30, 2026"
+        }
+      ],
+      "remaining_schedule": [
         {
           "week": 12,
           "team_id": "5",
@@ -14616,20 +14767,6 @@
           "opponent_id": "2",
           "rivalry_week": true,
           "source_week_marker": "*"
-        },
-        {
-          "week": 10,
-          "team_id": "1",
-          "opponent_id": "2",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 11,
-          "team_id": "1",
-          "opponent_id": "10",
-          "rivalry_week": false,
-          "source_week_marker": ""
         },
         {
           "week": 12,
@@ -14653,13 +14790,6 @@
           "source_week_marker": "*"
         },
         {
-          "week": 11,
-          "team_id": "2",
-          "opponent_id": "3",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
           "week": 12,
           "team_id": "2",
           "opponent_id": "11",
@@ -14670,13 +14800,6 @@
           "week": 13,
           "team_id": "2",
           "opponent_id": "12",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 10,
-          "team_id": "3",
-          "opponent_id": "4",
           "rivalry_week": false,
           "source_week_marker": ""
         },
@@ -14716,20 +14839,6 @@
           "source_week_marker": ""
         },
         {
-          "week": 10,
-          "team_id": "6",
-          "opponent_id": "9",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 11,
-          "team_id": "6",
-          "opponent_id": "7",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
           "week": 12,
           "team_id": "6",
           "opponent_id": "10",
@@ -14744,39 +14853,11 @@
           "source_week_marker": "*"
         },
         {
-          "week": 10,
-          "team_id": "7",
-          "opponent_id": "12",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
           "week": 14,
           "team_id": "7",
           "opponent_id": "11",
           "rivalry_week": true,
           "source_week_marker": "*"
-        },
-        {
-          "week": 10,
-          "team_id": "8",
-          "opponent_id": "11",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 11,
-          "team_id": "8",
-          "opponent_id": "12",
-          "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 11,
-          "team_id": "9",
-          "opponent_id": "11",
-          "rivalry_week": false,
-          "source_week_marker": ""
         },
         {
           "week": 14,
@@ -14818,7 +14899,9 @@
         6,
         7,
         8,
-        9
+        9,
+        10,
+        11
       ],
       "status": "in_progress",
       "yahoo_league_id": 941396,
@@ -15072,119 +15155,120 @@
         "PF-average playoff simulation enabled October 10, 2026. Historical 2017–2025 four-game starting records shown as empirical reference rates. Player-based model remains paused.",
         "Six Week 5 final matchups added October 13, 2026. Activity counts and roster snapshots remain as originally supplied.",
         "Week 6 scores and standings supplied October 21, 2026, cross-checked for overall record, PF, PA and division record. Moves and waiver priority through Week 6; current trade counts not supplied. Yahoo display ranks saved separately from calculated standings.",
-        "Final Weeks 1–9 box scores supplied November 10, 2026. All 108 team totals verified; FLEX tracked separately. Older roster and activity snapshots are not current."
+        "Final Weeks 1–9 box scores supplied November 10, 2026. All 108 team totals verified; FLEX tracked separately. Older roster and activity snapshots are not current.",
+        "Week 10 and 11 final team scores supplied November 30, 2026; all 12 records match Yahoo through Week 11. Player box scores remain complete through Week 9. Team names mapped by stable Yahoo team IDs."
       ],
       "standings_snapshot": {
-        "through_week": 9,
-        "supplied_date": "2026-11-10",
+        "through_week": 11,
+        "supplied_date": "2026-11-30",
         "teams": [
           {
             "team_id": "1",
             "manager": "Craig",
-            "wins": 3,
+            "wins": 5,
             "losses": 6,
             "ties": 0,
-            "pf": 979.4,
-            "pa": 1066.55
+            "pf": 1309.8,
+            "pa": 1349.5
           },
           {
             "team_id": "2",
             "manager": "Michael",
             "wins": 6,
-            "losses": 3,
+            "losses": 5,
             "ties": 0,
-            "pf": 1163.65,
-            "pa": 1010.7
+            "pf": 1390.9,
+            "pa": 1300.45
           },
           {
             "team_id": "3",
             "manager": "Ed",
-            "wins": 6,
-            "losses": 3,
+            "wins": 7,
+            "losses": 4,
             "ties": 0,
-            "pf": 1170.55,
-            "pa": 967.2
+            "pf": 1394.85,
+            "pa": 1178.5
           },
           {
             "team_id": "4",
             "manager": "Frank",
-            "wins": 2,
-            "losses": 7,
+            "wins": 3,
+            "losses": 8,
             "ties": 0,
-            "pf": 912.9,
-            "pa": 1053.8
+            "pf": 1129.1,
+            "pa": 1254.0
           },
           {
             "team_id": "5",
             "manager": "Josh",
-            "wins": 7,
-            "losses": 2,
+            "wins": 8,
+            "losses": 3,
             "ties": 0,
-            "pf": 1101.85,
-            "pa": 1021.1
+            "pf": 1296.1,
+            "pa": 1257.15
           },
           {
             "team_id": "6",
             "manager": "Dave",
             "wins": 2,
-            "losses": 7,
+            "losses": 9,
             "ties": 0,
-            "pf": 926.05,
-            "pa": 1078.3
+            "pf": 1107.1,
+            "pa": 1344.6
           },
           {
             "team_id": "7",
             "manager": "Paul",
-            "wins": 2,
-            "losses": 7,
+            "wins": 3,
+            "losses": 8,
             "ties": 0,
-            "pf": 921.3,
-            "pa": 1113.1
+            "pf": 1154.15,
+            "pa": 1368.75
           },
           {
             "team_id": "8",
             "manager": "Ryan",
             "wins": 6,
-            "losses": 3,
+            "losses": 5,
             "ties": 0,
-            "pf": 1022.7,
-            "pa": 1043.95
+            "pf": 1234.35,
+            "pa": 1304.15
           },
           {
             "team_id": "9",
             "manager": "Mike",
-            "wins": 8,
+            "wins": 10,
             "losses": 1,
             "ties": 0,
-            "pf": 1320.05,
-            "pa": 1061.65
+            "pf": 1621.75,
+            "pa": 1244.6
           },
           {
             "team_id": "10",
             "manager": "Nick",
-            "wins": 5,
-            "losses": 4,
+            "wins": 6,
+            "losses": 5,
             "ties": 0,
-            "pf": 1068.25,
-            "pa": 1163.7
+            "pf": 1355.1,
+            "pa": 1422.7
           },
           {
             "team_id": "11",
             "manager": "Bruce",
-            "wins": 4,
-            "losses": 5,
+            "wins": 5,
+            "losses": 6,
             "ties": 0,
-            "pf": 988.65,
-            "pa": 943.8
+            "pf": 1229.25,
+            "pa": 1206.75
           },
           {
             "team_id": "12",
             "manager": "Mark",
-            "wins": 3,
+            "wins": 5,
             "losses": 6,
             "ties": 0,
-            "pf": 1093.55,
-            "pa": 1145.05
+            "pf": 1370.7,
+            "pa": 1362.0
           }
         ]
       },
@@ -22968,7 +23052,9 @@
           "week": 9
         }
       ],
-      "position_scoring_basis": "Lineup slots: QB, RB, WR (two slots), TE, FLEX (two slots), K, DEF. FLEX excluded from RB/WR/TE."
+      "position_scoring_basis": "Lineup slots: QB, RB, WR (two slots), TE, FLEX (two slots), K, DEF. FLEX excluded from RB/WR/TE.",
+      "starter_box_scores_through_week": 9,
+      "playoff_rules_verification": "Saved league rules; current Yahoo settings have not been verified. Championship bracket uses explicitly labeled assumptions."
     }
   },
   "workbook_preferences": {
@@ -22981,5 +23067,5 @@
     "website_update_mode": "on_request",
     "note": "Record incoming schedules quickly; deploy accumulated website updates only when the user asks to update the site."
   },
-  "updated_at": "2026-11-10"
+  "updated_at": "2026-11-30"
 }
