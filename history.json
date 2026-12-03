@@ -13720,7 +13720,7 @@
           "team_name": "The Ants Marching",
           "moves": 5,
           "waiver_priority": 6,
-          "trades": null,
+          "trades": 4,
           "division": "Division 1"
         },
         {
@@ -13729,7 +13729,7 @@
           "team_name": "Big Butler Bids",
           "moves": 6,
           "waiver_priority": 2,
-          "trades": null,
+          "trades": 3,
           "division": "Division 3"
         },
         {
@@ -13738,7 +13738,7 @@
           "team_name": "Fu¢ked Again",
           "moves": 5,
           "waiver_priority": 7,
-          "trades": null,
+          "trades": 7,
           "division": "Division 2"
         },
         {
@@ -13747,7 +13747,7 @@
           "team_name": "I Be Tuten",
           "moves": 2,
           "waiver_priority": 5,
-          "trades": null,
+          "trades": 2,
           "division": "Division 1"
         },
         {
@@ -13756,7 +13756,7 @@
           "team_name": "Dancing Doodles",
           "moves": 8,
           "waiver_priority": 3,
-          "trades": null,
+          "trades": 10,
           "division": "Division 3",
           "previous_team_names": [
             "Phony Handshakes"
@@ -13768,7 +13768,7 @@
           "team_name": "Balls Deep",
           "moves": 4,
           "waiver_priority": 1,
-          "trades": null,
+          "trades": 7,
           "division": "Division 2"
         },
         {
@@ -13777,7 +13777,7 @@
           "team_name": "Space Dogs",
           "moves": 15,
           "waiver_priority": 10,
-          "trades": null,
+          "trades": 1,
           "division": "Division 3"
         },
         {
@@ -13786,7 +13786,7 @@
           "team_name": "Barking Bulldawgs",
           "moves": 7,
           "waiver_priority": 11,
-          "trades": null,
+          "trades": 2,
           "division": "Division 2",
           "previous_team_names": [
             "The Blockheads Marching"
@@ -13798,7 +13798,7 @@
           "team_name": "The Downfall",
           "moves": 4,
           "waiver_priority": 9,
-          "trades": null,
+          "trades": 1,
           "division": "Division 1",
           "previous_team_names": [
             "Blocking March heads"
@@ -13810,7 +13810,7 @@
           "team_name": "Ricky Kicks",
           "moves": 3,
           "waiver_priority": 8,
-          "trades": null,
+          "trades": 1,
           "division": "Division 2"
         },
         {
@@ -13819,7 +13819,7 @@
           "team_name": "The Storm",
           "moves": 7,
           "waiver_priority": 12,
-          "trades": null,
+          "trades": 2,
           "division": "Division 3"
         },
         {
@@ -13828,7 +13828,7 @@
           "team_name": "wacky waving arms",
           "moves": 8,
           "waiver_priority": 4,
-          "trades": null,
+          "trades": 6,
           "division": "Division 1"
         }
       ],
@@ -14744,16 +14744,99 @@
             "11"
           ],
           "source": "Yahoo final matchup results supplied November 30, 2026"
-        }
-      ],
-      "remaining_schedule": [
+        },
         {
           "week": 12,
           "team_id": "5",
           "opponent_id": "7",
           "rivalry_week": true,
-          "source_week_marker": "*"
+          "source_week_marker": "*",
+          "score": 155.8,
+          "opponent_score": 143.15,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "7"
+          ],
+          "source": "Yahoo final matchup results supplied December 2, 2026"
         },
+        {
+          "week": 12,
+          "team_id": "1",
+          "opponent_id": "9",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "score": 150.55,
+          "opponent_score": 156.55,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "1",
+            "9"
+          ],
+          "source": "Yahoo final matchup results supplied December 2, 2026"
+        },
+        {
+          "week": 12,
+          "team_id": "2",
+          "opponent_id": "11",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "score": 124.05,
+          "opponent_score": 131.3,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "2",
+            "11"
+          ],
+          "source": "Yahoo final matchup results supplied December 2, 2026"
+        },
+        {
+          "week": 12,
+          "team_id": "3",
+          "opponent_id": "8",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "score": 132.45,
+          "opponent_score": 134.4,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "3",
+            "8"
+          ],
+          "source": "Yahoo final matchup results supplied December 2, 2026"
+        },
+        {
+          "week": 12,
+          "team_id": "4",
+          "opponent_id": "12",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "score": 126.4,
+          "opponent_score": 103.3,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "4",
+            "12"
+          ],
+          "source": "Yahoo final matchup results supplied December 2, 2026"
+        },
+        {
+          "week": 12,
+          "team_id": "6",
+          "opponent_id": "10",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "score": 58.3,
+          "opponent_score": 125.1,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "6",
+            "10"
+          ],
+          "source": "Yahoo final matchup results supplied December 2, 2026"
+        }
+      ],
+      "remaining_schedule": [
         {
           "week": 13,
           "team_id": "5",
@@ -14765,13 +14848,6 @@
           "week": 14,
           "team_id": "5",
           "opponent_id": "2",
-          "rivalry_week": true,
-          "source_week_marker": "*"
-        },
-        {
-          "week": 12,
-          "team_id": "1",
-          "opponent_id": "9",
           "rivalry_week": true,
           "source_week_marker": "*"
         },
@@ -14790,25 +14866,11 @@
           "source_week_marker": "*"
         },
         {
-          "week": 12,
-          "team_id": "2",
-          "opponent_id": "11",
-          "rivalry_week": true,
-          "source_week_marker": "*"
-        },
-        {
           "week": 13,
           "team_id": "2",
           "opponent_id": "12",
           "rivalry_week": false,
           "source_week_marker": ""
-        },
-        {
-          "week": 12,
-          "team_id": "3",
-          "opponent_id": "8",
-          "rivalry_week": true,
-          "source_week_marker": "*"
         },
         {
           "week": 13,
@@ -14825,25 +14887,11 @@
           "source_week_marker": "*"
         },
         {
-          "week": 12,
-          "team_id": "4",
-          "opponent_id": "12",
-          "rivalry_week": true,
-          "source_week_marker": "*"
-        },
-        {
           "week": 13,
           "team_id": "4",
           "opponent_id": "6",
           "rivalry_week": false,
           "source_week_marker": ""
-        },
-        {
-          "week": 12,
-          "team_id": "6",
-          "opponent_id": "10",
-          "rivalry_week": true,
-          "source_week_marker": "*"
         },
         {
           "week": 14,
@@ -14901,7 +14949,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "status": "in_progress",
       "yahoo_league_id": 941396,
@@ -15156,121 +15205,136 @@
         "Six Week 5 final matchups added October 13, 2026. Activity counts and roster snapshots remain as originally supplied.",
         "Week 6 scores and standings supplied October 21, 2026, cross-checked for overall record, PF, PA and division record. Moves and waiver priority through Week 6; current trade counts not supplied. Yahoo display ranks saved separately from calculated standings.",
         "Final Weeks 1–9 box scores supplied November 10, 2026. All 108 team totals verified; FLEX tracked separately. Older roster and activity snapshots are not current.",
-        "Week 10 and 11 final team scores supplied November 30, 2026; all 12 records match Yahoo through Week 11. Player box scores remain complete through Week 9. Team names mapped by stable Yahoo team IDs."
+        "Week 10 and 11 final team scores supplied November 30, 2026; all 12 records match Yahoo through Week 11. Player box scores remain complete through Week 9. Team names mapped by stable Yahoo team IDs.",
+        "All six Week 12 results and 12 starting lineups supplied December 2, 2026. Starter coverage includes Weeks 1–9 and 12. All 12 records match Yahoo after Week 12.",
+        "Yahoo transaction log supplied December 2, 2026. It lists 23 completed and 2 vetoed trades dated September 22–December 1."
       ],
       "standings_snapshot": {
-        "through_week": 11,
-        "supplied_date": "2026-11-30",
+        "through_week": 12,
+        "supplied_date": "2026-12-02",
         "teams": [
           {
             "team_id": "1",
             "manager": "Craig",
             "wins": 5,
-            "losses": 6,
+            "losses": 7,
             "ties": 0,
-            "pf": 1309.8,
-            "pa": 1349.5
+            "pf": 1460.35,
+            "pa": 1506.05,
+            "yahoo_rank": 9
           },
           {
             "team_id": "2",
             "manager": "Michael",
             "wins": 6,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "pf": 1390.9,
-            "pa": 1300.45
+            "pf": 1514.95,
+            "pa": 1431.75,
+            "yahoo_rank": 6
           },
           {
             "team_id": "3",
             "manager": "Ed",
             "wins": 7,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "pf": 1394.85,
-            "pa": 1178.5
+            "pf": 1527.3,
+            "pa": 1312.9,
+            "yahoo_rank": 4
           },
           {
             "team_id": "4",
             "manager": "Frank",
-            "wins": 3,
+            "wins": 4,
             "losses": 8,
             "ties": 0,
-            "pf": 1129.1,
-            "pa": 1254.0
+            "pf": 1255.5,
+            "pa": 1357.3,
+            "yahoo_rank": 10
           },
           {
             "team_id": "5",
             "manager": "Josh",
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
             "ties": 0,
-            "pf": 1296.1,
-            "pa": 1257.15
+            "pf": 1451.9,
+            "pa": 1400.3,
+            "yahoo_rank": 2
           },
           {
             "team_id": "6",
             "manager": "Dave",
             "wins": 2,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "pf": 1107.1,
-            "pa": 1344.6
+            "pf": 1165.4,
+            "pa": 1469.7,
+            "yahoo_rank": 12
           },
           {
             "team_id": "7",
             "manager": "Paul",
             "wins": 3,
-            "losses": 8,
+            "losses": 9,
             "ties": 0,
-            "pf": 1154.15,
-            "pa": 1368.75
+            "pf": 1297.3,
+            "pa": 1524.55,
+            "yahoo_rank": 11
           },
           {
             "team_id": "8",
             "manager": "Ryan",
-            "wins": 6,
+            "wins": 7,
             "losses": 5,
             "ties": 0,
-            "pf": 1234.35,
-            "pa": 1304.15
+            "pf": 1368.75,
+            "pa": 1436.6,
+            "yahoo_rank": 5
           },
           {
             "team_id": "9",
             "manager": "Mike",
-            "wins": 10,
+            "wins": 11,
             "losses": 1,
             "ties": 0,
-            "pf": 1621.75,
-            "pa": 1244.6
+            "pf": 1778.3,
+            "pa": 1395.15,
+            "yahoo_rank": 1
           },
           {
             "team_id": "10",
             "manager": "Nick",
-            "wins": 6,
+            "wins": 7,
             "losses": 5,
             "ties": 0,
-            "pf": 1355.1,
-            "pa": 1422.7
+            "pf": 1480.2,
+            "pa": 1481.0,
+            "yahoo_rank": 3
           },
           {
             "team_id": "11",
             "manager": "Bruce",
-            "wins": 5,
+            "wins": 6,
             "losses": 6,
             "ties": 0,
-            "pf": 1229.25,
-            "pa": 1206.75
+            "pf": 1360.55,
+            "pa": 1330.8,
+            "yahoo_rank": 7
           },
           {
             "team_id": "12",
             "manager": "Mark",
             "wins": 5,
-            "losses": 6,
+            "losses": 7,
             "ties": 0,
-            "pf": 1370.7,
-            "pa": 1362.0
+            "pf": 1474.0,
+            "pa": 1488.4,
+            "yahoo_rank": 8
           }
-        ]
+        ],
+        "points_source": "Calculated from saved matchup results"
       },
       "activity_through_week": 6,
       "starter_box_scores": [
@@ -23050,11 +23114,1400 @@
           },
           "team_id": "12",
           "week": 9
+        },
+        {
+          "team": "Dancing Doodles",
+          "manager": "Josh",
+          "reported_total": 155.8,
+          "starters": [
+            {
+              "player": "C.J. Stroud",
+              "position": "QB",
+              "slot": "QB",
+              "points": 30.0
+            },
+            {
+              "player": "Jahmyr Gibbs",
+              "position": "RB",
+              "slot": "RB",
+              "points": 50.2
+            },
+            {
+              "player": "Jordyn Tyson",
+              "position": "WR",
+              "slot": "WR",
+              "points": 6.8
+            },
+            {
+              "player": "Ladd McConkey",
+              "position": "WR",
+              "slot": "WR",
+              "points": 5.8
+            },
+            {
+              "player": "Brenton Strange",
+              "position": "TE",
+              "slot": "TE",
+              "points": 10.8
+            },
+            {
+              "player": "Mike Evans",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 5.9
+            },
+            {
+              "player": "Bijan Robinson",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 26.3
+            },
+            {
+              "player": "Eddy Pineiro",
+              "position": "K",
+              "slot": "K",
+              "points": 8.0
+            },
+            {
+              "player": "Patriots",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 12.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 30.0,
+            "RB": 50.2,
+            "WR": 12.6,
+            "TE": 10.8,
+            "FLEX": 32.2,
+            "K": 8.0,
+            "DEF": 12.0
+          },
+          "team_id": "5",
+          "week": 12
+        },
+        {
+          "team": "Space Dogs",
+          "manager": "Paul",
+          "reported_total": 143.15,
+          "starters": [
+            {
+              "player": "Caleb Williams",
+              "position": "QB",
+              "slot": "QB",
+              "points": 30.75
+            },
+            {
+              "player": "Jonah Coleman",
+              "position": "RB",
+              "slot": "RB",
+              "points": 15.2
+            },
+            {
+              "player": "Nico Collins",
+              "position": "WR",
+              "slot": "WR",
+              "points": 16.2
+            },
+            {
+              "player": "DeVonta Smith",
+              "position": "WR",
+              "slot": "WR",
+              "points": 45.0
+            },
+            {
+              "player": "Tyler Warren",
+              "position": "TE",
+              "slot": "TE",
+              "points": 12.3
+            },
+            {
+              "player": "Ja'Marr Chase",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 2.5
+            },
+            {
+              "player": "Antonio Williams",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 7.2
+            },
+            {
+              "player": "Brandon Aubrey",
+              "position": "K",
+              "slot": "K",
+              "points": 10.0
+            },
+            {
+              "player": "Jaguars",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 4.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 30.75,
+            "RB": 15.2,
+            "WR": 61.2,
+            "TE": 12.3,
+            "FLEX": 9.7,
+            "K": 10.0,
+            "DEF": 4.0
+          },
+          "team_id": "7",
+          "week": 12
+        },
+        {
+          "team": "The Ants Marching",
+          "manager": "Craig",
+          "reported_total": 150.55,
+          "starters": [
+            {
+              "player": "Jared Goff",
+              "position": "QB",
+              "slot": "QB",
+              "points": 20.95
+            },
+            {
+              "player": "Chuba Hubbard",
+              "position": "RB",
+              "slot": "RB",
+              "points": 44.0
+            },
+            {
+              "player": "Amon-Ra St. Brown",
+              "position": "WR",
+              "slot": "WR",
+              "points": 21.6
+            },
+            {
+              "player": "Justin Jefferson",
+              "position": "WR",
+              "slot": "WR",
+              "points": 15.4
+            },
+            {
+              "player": "Travis Kelce",
+              "position": "TE",
+              "slot": "TE",
+              "points": 11.1
+            },
+            {
+              "player": "Rashee Rice",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 3.9
+            },
+            {
+              "player": "Emmett Johnson",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 19.6
+            },
+            {
+              "player": "Cairo Santos",
+              "position": "K",
+              "slot": "K",
+              "points": 8.0
+            },
+            {
+              "player": "Broncos",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 6.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 20.95,
+            "RB": 44.0,
+            "WR": 37.0,
+            "TE": 11.1,
+            "FLEX": 23.5,
+            "K": 8.0,
+            "DEF": 6.0
+          },
+          "team_id": "1",
+          "week": 12
+        },
+        {
+          "team": "The Downfall",
+          "manager": "Mike",
+          "reported_total": 156.55,
+          "starters": [
+            {
+              "player": "Dak Prescott",
+              "position": "QB",
+              "slot": "QB",
+              "points": 28.45
+            },
+            {
+              "player": "Bucky Irving",
+              "position": "RB",
+              "slot": "RB",
+              "points": 29.7
+            },
+            {
+              "player": "CeeDee Lamb",
+              "position": "WR",
+              "slot": "WR",
+              "points": 20.4
+            },
+            {
+              "player": "Christian Watson",
+              "position": "WR",
+              "slot": "WR",
+              "points": 16.5
+            },
+            {
+              "player": "Isaiah Likely",
+              "position": "TE",
+              "slot": "TE",
+              "points": 4.0
+            },
+            {
+              "player": "Chris Olave",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 19.9
+            },
+            {
+              "player": "Derrick Henry",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 9.6
+            },
+            {
+              "player": "Cam Little",
+              "position": "K",
+              "slot": "K",
+              "points": 15.0
+            },
+            {
+              "player": "Jets",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 13.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 28.45,
+            "RB": 29.7,
+            "WR": 36.9,
+            "TE": 4.0,
+            "FLEX": 29.5,
+            "K": 15.0,
+            "DEF": 13.0
+          },
+          "team_id": "9",
+          "week": 12
+        },
+        {
+          "team": "Big Butler Bids",
+          "manager": "Michael",
+          "reported_total": 124.05,
+          "starters": [
+            {
+              "player": "Joe Burrow",
+              "position": "QB",
+              "slot": "QB",
+              "points": 20.55
+            },
+            {
+              "player": "Jaylen Warren",
+              "position": "RB",
+              "slot": "RB",
+              "points": 5.6
+            },
+            {
+              "player": "Drake London",
+              "position": "WR",
+              "slot": "WR",
+              "points": 16.8
+            },
+            {
+              "player": "Malik Nabers",
+              "position": "WR",
+              "slot": "WR",
+              "points": 11.7
+            },
+            {
+              "player": "Sam LaPorta",
+              "position": "TE",
+              "slot": "TE",
+              "points": 14.4
+            },
+            {
+              "player": "Blake Corum",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 28.5
+            },
+            {
+              "player": "Luther Burden III",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 7.5
+            },
+            {
+              "player": "Jake Bates",
+              "position": "K",
+              "slot": "K",
+              "points": 9.0
+            },
+            {
+              "player": "Chiefs",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 10.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 20.55,
+            "RB": 5.6,
+            "WR": 28.5,
+            "TE": 14.4,
+            "FLEX": 36.0,
+            "K": 9.0,
+            "DEF": 10.0
+          },
+          "team_id": "2",
+          "week": 12
+        },
+        {
+          "team": "The Storm",
+          "manager": "Bruce",
+          "reported_total": 131.3,
+          "starters": [
+            {
+              "player": "Deshaun Watson",
+              "position": "QB",
+              "slot": "QB",
+              "points": 20.1
+            },
+            {
+              "player": "Jonathan Taylor",
+              "position": "RB",
+              "slot": "RB",
+              "points": 32.9
+            },
+            {
+              "player": "Rome Odunze",
+              "position": "WR",
+              "slot": "WR",
+              "points": 26.7
+            },
+            {
+              "player": "Tetairoa McMillan",
+              "position": "WR",
+              "slot": "WR",
+              "points": 13.7
+            },
+            {
+              "player": "Colston Loveland",
+              "position": "TE",
+              "slot": "TE",
+              "points": -0.5
+            },
+            {
+              "player": "David Montgomery",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 6.9
+            },
+            {
+              "player": "James Cook III",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 19.5
+            },
+            {
+              "player": "Evan McPherson",
+              "position": "K",
+              "slot": "K",
+              "points": 8.0
+            },
+            {
+              "player": "Seahawks",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 4.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 20.1,
+            "RB": 32.9,
+            "WR": 40.4,
+            "TE": -0.5,
+            "FLEX": 26.4,
+            "K": 8.0,
+            "DEF": 4.0
+          },
+          "team_id": "11",
+          "week": 12
+        },
+        {
+          "team": "Fu¢ked Again",
+          "manager": "Ed",
+          "reported_total": 132.45,
+          "starters": [
+            {
+              "player": "Josh Allen",
+              "position": "QB",
+              "slot": "QB",
+              "points": 4.35
+            },
+            {
+              "player": "Kyren Williams",
+              "position": "RB",
+              "slot": "RB",
+              "points": 16.5
+            },
+            {
+              "player": "Jaxon Smith-Njigba",
+              "position": "WR",
+              "slot": "WR",
+              "points": 26.8
+            },
+            {
+              "player": "DJ Moore",
+              "position": "WR",
+              "slot": "WR",
+              "points": 3.5
+            },
+            {
+              "player": "Tucker Kraft",
+              "position": "TE",
+              "slot": "TE",
+              "points": 3.4
+            },
+            {
+              "player": "Javonte Williams",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 33.3
+            },
+            {
+              "player": "Stefon Diggs",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 13.6
+            },
+            {
+              "player": "Matt Gay",
+              "position": "K",
+              "slot": "K",
+              "points": 13.0
+            },
+            {
+              "player": "Vikings",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 18.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 4.35,
+            "RB": 16.5,
+            "WR": 30.3,
+            "TE": 3.4,
+            "FLEX": 46.9,
+            "K": 13.0,
+            "DEF": 18.0
+          },
+          "team_id": "3",
+          "week": 12
+        },
+        {
+          "team": "Barking Bulldawgs",
+          "manager": "Ryan",
+          "reported_total": 134.4,
+          "starters": [
+            {
+              "player": "Jordan Love",
+              "position": "QB",
+              "slot": "QB",
+              "points": 10.6
+            },
+            {
+              "player": "Tony Pollard",
+              "position": "RB",
+              "slot": "RB",
+              "points": 14.2
+            },
+            {
+              "player": "Matthew Golden",
+              "position": "WR",
+              "slot": "WR",
+              "points": 4.9
+            },
+            {
+              "player": "Zay Flowers",
+              "position": "WR",
+              "slot": "WR",
+              "points": 22.0
+            },
+            {
+              "player": "Trey McBride",
+              "position": "TE",
+              "slot": "TE",
+              "points": 18.7
+            },
+            {
+              "player": "Jacory Croskey-Merritt",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 15.7
+            },
+            {
+              "player": "Ollie Gordon II",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 18.3
+            },
+            {
+              "player": "Chris Boswell",
+              "position": "K",
+              "slot": "K",
+              "points": 10.0
+            },
+            {
+              "player": "Commanders",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 20.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 10.6,
+            "RB": 14.2,
+            "WR": 26.9,
+            "TE": 18.7,
+            "FLEX": 34.0,
+            "K": 10.0,
+            "DEF": 20.0
+          },
+          "team_id": "8",
+          "week": 12
+        },
+        {
+          "team": "I Be Tuten",
+          "manager": "Frank",
+          "reported_total": 126.4,
+          "starters": [
+            {
+              "player": "Patrick Mahomes",
+              "position": "QB",
+              "slot": "QB",
+              "points": 8.9
+            },
+            {
+              "player": "Quinshon Judkins",
+              "position": "RB",
+              "slot": "RB",
+              "points": 8.6
+            },
+            {
+              "player": "Garrett Wilson",
+              "position": "WR",
+              "slot": "WR",
+              "points": 11.4
+            },
+            {
+              "player": "DK Metcalf",
+              "position": "WR",
+              "slot": "WR",
+              "points": 12.6
+            },
+            {
+              "player": "T.J. Hockenson",
+              "position": "TE",
+              "slot": "TE",
+              "points": 18.3
+            },
+            {
+              "player": "Saquon Barkley",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 0.7
+            },
+            {
+              "player": "Omarion Hampton",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 19.9
+            },
+            {
+              "player": "Ka'imi Fairbairn",
+              "position": "K",
+              "slot": "K",
+              "points": 18.0
+            },
+            {
+              "player": "Steelers",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 28.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 8.9,
+            "RB": 8.6,
+            "WR": 24.0,
+            "TE": 18.3,
+            "FLEX": 20.6,
+            "K": 18.0,
+            "DEF": 28.0
+          },
+          "team_id": "4",
+          "week": 12
+        },
+        {
+          "team": "wacky waving arms",
+          "manager": "Mark",
+          "reported_total": 103.3,
+          "starters": [
+            {
+              "player": "Trevor Lawrence",
+              "position": "QB",
+              "slot": "QB",
+              "points": 19.0
+            },
+            {
+              "player": "Christian McCaffrey",
+              "position": "RB",
+              "slot": "RB",
+              "points": 19.1
+            },
+            {
+              "player": "Jameson Williams",
+              "position": "WR",
+              "slot": "WR",
+              "points": 14.0
+            },
+            {
+              "player": "Josh Cameron",
+              "position": "WR",
+              "slot": "WR",
+              "points": 10.8
+            },
+            {
+              "player": "Mike Gesicki",
+              "position": "TE",
+              "slot": "TE",
+              "points": 2.1
+            },
+            {
+              "player": "Cam Skattebo",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 7.3
+            },
+            {
+              "player": "Zach Charbonnet",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 10.0
+            },
+            {
+              "player": "Spencer Shrader",
+              "position": "K",
+              "slot": "K",
+              "points": 14.0
+            },
+            {
+              "player": "Browns",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 7.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 19.0,
+            "RB": 19.1,
+            "WR": 24.8,
+            "TE": 2.1,
+            "FLEX": 17.3,
+            "K": 14.0,
+            "DEF": 7.0
+          },
+          "team_id": "12",
+          "week": 12
+        },
+        {
+          "team": "Balls Deep",
+          "manager": "Dave",
+          "reported_total": 58.3,
+          "starters": [
+            {
+              "player": "Matthew Stafford",
+              "position": "QB",
+              "slot": "QB",
+              "points": 5.0
+            },
+            {
+              "player": "Breece Hall",
+              "position": "RB",
+              "slot": "RB",
+              "points": 2.3
+            },
+            {
+              "player": "Germie Bernard",
+              "position": "WR",
+              "slot": "WR",
+              "points": 6.8
+            },
+            {
+              "player": "Carnell Tate",
+              "position": "WR",
+              "slot": "WR",
+              "points": 22.1
+            },
+            {
+              "player": "Dallas Goedert",
+              "position": "TE",
+              "slot": "TE",
+              "points": 1.9
+            },
+            {
+              "player": "Travis Etienne Jr.",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 11.9
+            },
+            {
+              "player": "Josh Downs",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 2.3
+            },
+            {
+              "player": "Will Reichard",
+              "position": "K",
+              "slot": "K",
+              "points": 4.0
+            },
+            {
+              "player": "Bears",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 2.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 5.0,
+            "RB": 2.3,
+            "WR": 28.9,
+            "TE": 1.9,
+            "FLEX": 14.2,
+            "K": 4.0,
+            "DEF": 2.0
+          },
+          "team_id": "6",
+          "week": 12
+        },
+        {
+          "team": "Ricky Kicks",
+          "manager": "Nick",
+          "reported_total": 125.1,
+          "starters": [
+            {
+              "player": "Tyler Shough",
+              "position": "QB",
+              "slot": "QB",
+              "points": 15.6
+            },
+            {
+              "player": "D'Andre Swift",
+              "position": "RB",
+              "slot": "RB",
+              "points": 29.2
+            },
+            {
+              "player": "George Pickens",
+              "position": "WR",
+              "slot": "WR",
+              "points": 11.7
+            },
+            {
+              "player": "KC Concepcion Jr.",
+              "position": "WR",
+              "slot": "WR",
+              "points": 11.3
+            },
+            {
+              "player": "George Kittle",
+              "position": "TE",
+              "slot": "TE",
+              "points": 13.5
+            },
+            {
+              "player": "Ashton Jeanty",
+              "position": "RB",
+              "slot": "W/R/T",
+              "points": 13.8
+            },
+            {
+              "player": "Jakobi Meyers",
+              "position": "WR",
+              "slot": "W/R/T",
+              "points": 12.0
+            },
+            {
+              "player": "Tyler Bass",
+              "position": "K",
+              "slot": "K",
+              "points": 11.0
+            },
+            {
+              "player": "Giants",
+              "position": "DEF",
+              "slot": "DEF",
+              "points": 7.0
+            }
+          ],
+          "slot_totals": {
+            "QB": 15.6,
+            "RB": 29.2,
+            "WR": 23.0,
+            "TE": 13.5,
+            "FLEX": 25.8,
+            "K": 11.0,
+            "DEF": 7.0
+          },
+          "team_id": "10",
+          "week": 12
         }
       ],
       "position_scoring_basis": "Lineup slots: QB, RB, WR (two slots), TE, FLEX (two slots), K, DEF. FLEX excluded from RB/WR/TE.",
-      "starter_box_scores_through_week": 9,
-      "playoff_rules_verification": "Saved league rules; current Yahoo settings have not been verified. Championship bracket uses explicitly labeled assumptions."
+      "starter_box_scores_through_week": 12,
+      "playoff_rules_verification": "Saved league rules; current Yahoo settings have not been verified. Championship bracket uses explicitly labeled assumptions.",
+      "trade_log": [
+        {
+          "date": "2026-12-01",
+          "time": "01:22",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "7",
+              "players": [
+                "Kyren Williams",
+                "Denzel Boston"
+              ]
+            },
+            {
+              "team_id": "3",
+              "players": [
+                "Nico Collins"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "time": "00:39",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "2",
+              "players": [
+                "Chase Brown",
+                "Kenny Gainwell"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Jordyn Tyson",
+                "Kyle Monangai"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "time": "16:40",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "4",
+              "players": [
+                "Adonai Mitchell",
+                "Chig Okonkwo"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Ladd McConkey"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "time": "10:34",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "6",
+              "players": [
+                "Carnell Tate",
+                "Josh Downs"
+              ]
+            },
+            {
+              "team_id": "12",
+              "players": [
+                "Parker Washington"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "time": "09:24",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "2",
+              "players": [
+                "Jordyn Tyson",
+                "Malik Nabers",
+                "Luther Burden III",
+                "Kyle Monangai"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Jahmyr Gibbs"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "time": "19:12",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "11",
+              "players": [
+                "Tetairoa McMillan",
+                "James Cook III",
+                "Colston Loveland"
+              ]
+            },
+            {
+              "team_id": "3",
+              "players": [
+                "Stefon Diggs",
+                "Jaxon Smith-Njigba"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "time": "17:01",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "3",
+              "players": [
+                "Tucker Kraft"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Brenton Strange",
+                "Jordyn Tyson"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "time": "15:02",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "8",
+              "players": [
+                "Zay Flowers",
+                "Ollie Gordon II",
+                "A.J. Brown"
+              ]
+            },
+            {
+              "team_id": "1",
+              "players": [
+                "Justin Jefferson",
+                "J.K. Dobbins"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "time": "12:27",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "8",
+              "players": [
+                "Jordan Love"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Chase Brown"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "time": "20:52",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "12",
+              "players": [
+                "Josh Downs"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Kyle Monangai"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "time": "03:08",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "4",
+              "players": [
+                "Ladd McConkey",
+                "Quinshon Judkins"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Jordan Love"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-14",
+          "time": "14:05",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "9",
+              "players": [
+                "Derrick Henry"
+              ]
+            },
+            {
+              "team_id": "10",
+              "players": [
+                "Tyler Shough",
+                "KC Concepcion Jr.",
+                "Ashton Jeanty"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-14",
+          "time": "10:17",
+          "status": "vetoed",
+          "sides": [
+            {
+              "team_id": "8",
+              "players": [
+                "Jordan Love"
+              ]
+            },
+            {
+              "team_id": "4",
+              "players": [
+                "DeMario Douglas",
+                "Hunter Henry"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-14",
+          "time": "09:20",
+          "status": "vetoed",
+          "sides": [
+            {
+              "team_id": "9",
+              "players": [
+                "Derrick Henry"
+              ]
+            },
+            {
+              "team_id": "10",
+              "players": [
+                "Makai Lemon",
+                "KC Concepcion Jr.",
+                "Tyler Shough"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "time": "09:20",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "5",
+              "players": [
+                "Josh Downs",
+                "Tucker Kraft",
+                "Quinshon Judkins"
+              ]
+            },
+            {
+              "team_id": "6",
+              "players": [
+                "Parker Washington",
+                "Mark Andrews"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "time": "09:20",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "3",
+              "players": [
+                "James Cook III",
+                "Jordyn Tyson",
+                "Colston Loveland"
+              ]
+            },
+            {
+              "team_id": "1",
+              "players": [
+                "Amon-Ra St. Brown",
+                "Travis Kelce"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "time": "19:07",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "6",
+              "players": [
+                "Tank Dell",
+                "Quinshon Judkins"
+              ]
+            },
+            {
+              "team_id": "12",
+              "players": [
+                "Jameson Williams"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "time": "19:44",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "5",
+              "players": [
+                "Puka Nacua"
+              ]
+            },
+            {
+              "team_id": "12",
+              "players": [
+                "Carnell Tate",
+                "Zach Charbonnet"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "time": "16:46",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "3",
+              "players": [
+                "Javonte Williams",
+                "Jalen Coker"
+              ]
+            },
+            {
+              "team_id": "6",
+              "players": [
+                "Malik Washington",
+                "Breece Hall",
+                "Drake Maye"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "time": "05:01",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "1",
+              "players": [
+                "Ollie Gordon II",
+                "Jared Goff"
+              ]
+            },
+            {
+              "team_id": "11",
+              "players": [
+                "Stefon Diggs",
+                "Woody Marks",
+                "Rome Odunze",
+                "David Montgomery"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-10-16",
+          "time": "17:48",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "3",
+              "players": [
+                "Devaughn Vele",
+                "Amon-Ra St. Brown"
+              ]
+            },
+            {
+              "team_id": "12",
+              "players": [
+                "Christian McCaffrey",
+                "Michael Wilson"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-09-30",
+          "time": "19:43",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "3",
+              "players": [
+                "Drake Maye",
+                "Breece Hall"
+              ]
+            },
+            {
+              "team_id": "6",
+              "players": [
+                "Jameson Williams",
+                "Matthew Stafford"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-09-22",
+          "time": "20:28",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "1",
+              "players": [
+                "Rashee Rice",
+                "A.J. Brown"
+              ]
+            },
+            {
+              "team_id": "6",
+              "players": [
+                "Javonte Williams",
+                "Breece Hall"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-09-22",
+          "time": "20:28",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "2",
+              "players": [
+                "Drake London"
+              ]
+            },
+            {
+              "team_id": "12",
+              "players": [
+                "Tee Higgins",
+                "Trevor Lawrence"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-09-22",
+          "time": "10:20",
+          "status": "completed",
+          "sides": [
+            {
+              "team_id": "6",
+              "players": [
+                "Kyler Murray",
+                "Jalen Coker",
+                "Josh Downs"
+              ]
+            },
+            {
+              "team_id": "5",
+              "players": [
+                "Zach Charbonnet",
+                "Ladd McConkey",
+                "C.J. Stroud"
+              ]
+            }
+          ]
+        }
+      ],
+      "trade_activity_through_date": "2026-12-01"
     }
   },
   "workbook_preferences": {
@@ -23067,5 +24520,5 @@
     "website_update_mode": "on_request",
     "note": "Record incoming schedules quickly; deploy accumulated website updates only when the user asks to update the site."
   },
-  "updated_at": "2026-11-30"
+  "updated_at": "2026-12-02"
 }

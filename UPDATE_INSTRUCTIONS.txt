@@ -1,4 +1,4 @@
-BUDZIK INVITATIONAL — WEEK 11 UPDATE
+BUDZIK INVITATIONAL — WEEK 12 AND TRADE LOG UPDATE
 
 1. Extract this ZIP and open index.html to preview the website.
 2. Open your existing bernick4-cyber/budzikinvitational GitHub repository.
@@ -8,16 +8,17 @@ BUDZIK INVITATIONAL — WEEK 11 UPDATE
    use the updated files. Streamlit main file remains app.py.
 
 IMPORTANT CHANGED FILES
-history.json, index.html, bundle.js, analytics.js, analytics-ui.js, app.js
-The ZIP also includes the supporting source, CSS, Streamlit launcher and
-requirements so it can be used as a complete website package.
+history.json, index.html, bundle.js, analytics.js, analytics-ui.js, app.js,
+index.template.html, style.css
+The site continues to use the repository’s existing Streamlit launcher.
 
 DATA COVERAGE
-Team results: Weeks 1–11, 66 matchups. All 12 records match supplied Yahoo
+Team results: Weeks 1–12, 72 matchups. All 12 records match supplied Yahoo
 records. Renamed teams mapped by Yahoo team ID.
-Remaining schedule: Weeks 12–14, 18 matchups.
-Position averages and trade player samples: Weeks 1–9 only. FLEX separate.
-No Week 10–11 player scores or position totals were invented.
+Remaining schedule: Weeks 13–14, 12 matchups.
+Position averages and trade player samples: Weeks 1–9 and 12. FLEX separate.
+Week 10–11 starter data is still pending. The trade log shows 23 completed
+and two vetoed trades from the supplied Yahoo history.
 
 PLAYOFF RULES
 Saved league qualification rules remain in use, pending confirmation of

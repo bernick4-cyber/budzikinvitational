@@ -1,6 +1,6 @@
 // Calculations for the current-season analysis pages. No network dependencies.
 export const SLOTS=['QB','RB','WR','TE','FLEX','K','DEF'];
-export function positionAverages(season,{from=1,to=9}={}) {
+export function positionAverages(season,{from=1,to=season.starter_box_scores_through_week}={}) {
  return season.teams.map(t=>{const boxes=season.starter_box_scores.filter(b=>String(b.team_id)===String(t.team_id)&&b.week>=from&&b.week<=to);const totals=Object.fromEntries(SLOTS.map(p=>[p,0]));for(const b of boxes)for(const p of SLOTS)totals[p]+=b.slot_totals[p];return {...t,games:boxes.length,totals,averages:Object.fromEntries(SLOTS.map(p=>[p,boxes.length?totals[p]/boxes.length:0])),avgTotal:boxes.length?boxes.reduce((n,b)=>n+b.reported_total,0)/boxes.length:0};});
 }
 export function observedPlayers(season) {
@@ -58,4 +58,15 @@ export function divisionPaths(archive,manager) {
  function visit(k,counts,ownWins){if(k===schedule.length){const g=groups[ownWins],top=Math.max(...counts),me=counts[target];g.paths++;if(me<top)g.behind++;else if(counts.filter(v=>v===top).length>1)g.tied++;else g.outright++;return;}const game=schedule[k],a=index.get(String(game.team_id)),b=index.get(String(game.opponent_id));for(const winner of [a,b]){if(winner!==undefined)counts[winner]++;visit(k+1,counts,ownWins+(winner===target?1:0));if(winner!==undefined)counts[winner]--;}}
  visit(0,current.map(t=>t.wins),0);
  return {groups,schedule,current,ownGames,manager,division:current[target].division};
+}
+
+// Deterministic win/loss picker. Future scores are never generated.
+export function winnerScenario(archive,picks={}) {
+ const season=archive.seasons['2026'];
+ const rows=season.teams.map(t=>{let wins=0,losses=0,ties=0,pf=0;for(const g of archive.games.filter(g=>g.season==='2026'&&g.phase==='regular_season')){if(g.a.manager!==t.manager&&g.b.manager!==t.manager)continue;const [x,y]=g.a.manager===t.manager?[g.a.score,g.b.score]:[g.b.score,g.a.score];wins+=x>y;losses+=x<y;ties+=x===y;pf+=x;}return {...t,wins,losses,ties,pf,pickedWins:0,pickedLosses:0,unpicked:0};});
+ const byId=new Map(rows.map(t=>[String(t.team_id),t]));let selected=0;
+ for(const g of remainingGames(season)){const key=fixtureKey(g),a=byId.get(String(g.team_id)),b=byId.get(String(g.opponent_id)),winner=picks[key];if(winner===undefined||winner===''){a.unpicked++;b.unpicked++;continue;}if(![String(g.team_id),String(g.opponent_id)].includes(String(winner)))throw new Error('Winner must be one of the matchup teams.');const win=byId.get(String(winner)),lose=win===a?b:a;win.wins++;win.pickedWins++;lose.losses++;lose.pickedLosses++;selected++;}
+ const seeds=finalSeeds(rows),seedMap=new Map(seeds.map((t,i)=>[t.manager,i+1]));
+ const cmp=(a,b)=>(b.wins+.5*b.ties)-(a.wins+.5*a.ties)||b.pf-a.pf||a.manager.localeCompare(b.manager);
+ return {rows:rows.map(t=>({...t,seed:seedMap.get(t.manager)||null})).sort(cmp),seeds,selected,total:season.remaining_schedule.length,complete:selected===season.remaining_schedule.length};
 }
