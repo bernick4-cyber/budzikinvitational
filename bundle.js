@@ -523,13 +523,32 @@ function gamesList(games) {
   games.forEach(g=>{const key=`${g.season}|${g.week}`;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(g);});
   return [...groups.values()].map(gs=>`<section class="matchweek"><div class="week-heading"><h2>${gs[0].season} · Week ${gs[0].week}${gs.some(g=>g.weekInferred)?' (inferred)':''}</h2><span>${gs.length} ${gs.length===1?'matchup':'matchups'}</span></div><div class="game-grid">${gs.map(gameCard).join('')}</div></section>`).join('');
 }
+function inProgressMatchups(games, teams) {
+  if (!games.length) return '';
+  const byId = new Map(teams.map(team => [team.id, team]));
+  return `<section class="matchweek"><div class="week-heading"><h2>In-progress matchups</h2><span>Yahoo snapshot · ${escape(games[0].in_progress.snapshot_date)}</span></div><div class="game-grid">${games.map(g => {
+    const scores = g.in_progress;
+    const row = (id, score, projected) => {
+      const team = byId.get(String(id));
+      return `<div class="score-row"><div class="name">${managerLink(team.manager)}<small>${escape(team.team_name)}</small></div><div><span class="score">${number(score)}</span><br><small>Projected ${number(projected)}</small></div></div>`;
+    };
+    return `<article class="game-card"><div class="game-top"><span class="badge">In progress</span><span class="meta">Week ${g.week}${g.rivalry_week ? ' · Rivalry Week' : ''}</span></div>${row(g.team_id, scores.score, scores.projected_score)}${row(g.opponent_id, scores.opponent_score, scores.opponent_projected_score)}</article>`;
+  }).join('')}</div></section>`;
+}
 function matchupView() {
   const games=filterGames(archive,{season:state.season,phase:state.phase,week:state.week,manager:state.manager});
-  const weeks=[...new Set(filterGames(archive,{season:state.season}).map(g=>g.week))].sort((a,b)=>a-b);
+  const season = archive.seasons[state.season];
+  const snapshots = (season.remaining_schedule || []).filter(g => g.in_progress);
+  const managerIds = new Set(season.teams.filter(t => state.manager === 'all' || t.manager === state.manager).map(t => t.id));
+  const inProgress = ['all', 'regular_season'].includes(state.phase) ? snapshots.filter(g =>
+    (state.week === 'all' || g.week === Number(state.week)) &&
+    (managerIds.has(String(g.team_id)) || managerIds.has(String(g.opponent_id)))
+  ) : [];
+  const weeks = [...new Set([...filterGames(archive, {season: state.season}), ...snapshots].map(g => g.week))].sort((a,b) => a-b);
   const managers=archive.seasons[state.season].teams.map(t=>[t.manager,t.manager]).sort((a,b)=>a[0].localeCompare(b[0]));
   return heading('THE SCOREBOARD','Every matchup. Every margin.','Filter the captured results by phase, week, or manager.')+
     `<div class="filters">${select('Season phase','phase',Object.entries(PHASE_LABELS))}${select('Week','week',[['all','All weeks'],...weeks.map(w=>[w,`Week ${w}`])])}${select('Manager','manager',[['all','All managers'],...managers])}<span class="spacer"></span><span class="count">${games.length} results</span><button class="secondary" data-export="matchups">Export CSV ↓</button></div>`+
-    (state.season==='2016'&&filterGames(archive,{season:'2016',phase:'unconfirmed'}).length?'<div class="notice">2016 Weeks 1–14 still need season-phase confirmation. Choose “Phase unconfirmed” for those 70 games. The “Playoffs” filter shows the separately supplied Week 15 semifinals and Week 16 final.</div>':'')+gamesList(games);
+    (state.season==='2016'&&filterGames(archive,{season:'2016',phase:'unconfirmed'}).length?'<div class="notice">2016 Weeks 1–14 still need season-phase confirmation. Choose “Phase unconfirmed” for those 70 games. The “Playoffs” filter shows the separately supplied Week 15 semifinals and Week 16 final.</div>':'')+inProgressMatchups(inProgress, season.teams)+(games.length || !inProgress.length ? gamesList(games) : '');
 }
 function playoffView() {
   const s=archive.seasons[state.season],games=filterGames(archive,{season:state.season,phase:'playoffs'});

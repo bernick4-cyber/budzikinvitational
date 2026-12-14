@@ -14834,92 +14834,182 @@
             "10"
           ],
           "source": "Yahoo final matchup results supplied December 2, 2026"
-        }
-      ],
-      "remaining_schedule": [
+        },
         {
           "week": 13,
           "team_id": "5",
           "opponent_id": "8",
           "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 14,
-          "team_id": "5",
-          "opponent_id": "2",
-          "rivalry_week": true,
-          "source_week_marker": "*"
+          "source_week_marker": "",
+          "score": 119.9,
+          "opponent_score": 125.8,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "5",
+            "8"
+          ],
+          "source": "Yahoo final matchup results supplied December 14, 2026"
         },
         {
           "week": 13,
           "team_id": "1",
           "opponent_id": "7",
           "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 14,
-          "team_id": "1",
-          "opponent_id": "4",
-          "rivalry_week": true,
-          "source_week_marker": "*"
+          "source_week_marker": "",
+          "score": 125.7,
+          "opponent_score": 97.4,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "1",
+            "7"
+          ],
+          "source": "Yahoo final matchup results supplied December 14, 2026"
         },
         {
           "week": 13,
           "team_id": "2",
           "opponent_id": "12",
           "rivalry_week": false,
-          "source_week_marker": ""
+          "source_week_marker": "",
+          "score": 93.3,
+          "opponent_score": 92.6,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "2",
+            "12"
+          ],
+          "source": "Yahoo final matchup results supplied December 14, 2026"
         },
         {
           "week": 13,
           "team_id": "3",
           "opponent_id": "9",
           "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 14,
-          "team_id": "3",
-          "opponent_id": "10",
-          "rivalry_week": true,
-          "source_week_marker": "*"
+          "source_week_marker": "",
+          "score": 72.35,
+          "opponent_score": 111.45,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "3",
+            "9"
+          ],
+          "source": "Yahoo final matchup results supplied December 14, 2026"
         },
         {
           "week": 13,
           "team_id": "4",
           "opponent_id": "6",
           "rivalry_week": false,
-          "source_week_marker": ""
-        },
-        {
-          "week": 14,
-          "team_id": "6",
-          "opponent_id": "8",
-          "rivalry_week": true,
-          "source_week_marker": "*"
-        },
-        {
-          "week": 14,
-          "team_id": "7",
-          "opponent_id": "11",
-          "rivalry_week": true,
-          "source_week_marker": "*"
-        },
-        {
-          "week": 14,
-          "team_id": "9",
-          "opponent_id": "12",
-          "rivalry_week": true,
-          "source_week_marker": "*"
+          "source_week_marker": "",
+          "score": 86.15,
+          "opponent_score": 132.4,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "4",
+            "6"
+          ],
+          "source": "Yahoo final matchup results supplied December 14, 2026"
         },
         {
           "week": 13,
           "team_id": "10",
           "opponent_id": "11",
           "rivalry_week": false,
-          "source_week_marker": ""
+          "source_week_marker": "",
+          "score": 111.0,
+          "opponent_score": 146.4,
+          "phase": "regular_season",
+          "confirmed_by_team_ids": [
+            "10",
+            "11"
+          ],
+          "source": "Yahoo final matchup results supplied December 14, 2026"
+        }
+      ],
+      "remaining_schedule": [
+        {
+          "week": 14,
+          "team_id": "5",
+          "opponent_id": "2",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "in_progress": {
+            "score": 114.8,
+            "opponent_score": 108.55,
+            "projected_score": 114.8,
+            "opponent_projected_score": 108.55,
+            "snapshot_date": "2026-12-14"
+          }
+        },
+        {
+          "week": 14,
+          "team_id": "1",
+          "opponent_id": "4",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "in_progress": {
+            "score": 163.6,
+            "opponent_score": 69.75,
+            "projected_score": 163.6,
+            "opponent_projected_score": 84.79,
+            "snapshot_date": "2026-12-14"
+          }
+        },
+        {
+          "week": 14,
+          "team_id": "3",
+          "opponent_id": "10",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "in_progress": {
+            "score": 166.0,
+            "opponent_score": 112.45,
+            "projected_score": 166.0,
+            "opponent_projected_score": 124.91,
+            "snapshot_date": "2026-12-14"
+          }
+        },
+        {
+          "week": 14,
+          "team_id": "6",
+          "opponent_id": "8",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "in_progress": {
+            "score": 77.4,
+            "opponent_score": 147.9,
+            "projected_score": 77.4,
+            "opponent_projected_score": 154.61,
+            "snapshot_date": "2026-12-14"
+          }
+        },
+        {
+          "week": 14,
+          "team_id": "7",
+          "opponent_id": "11",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "in_progress": {
+            "score": 66.1,
+            "opponent_score": 146.85,
+            "projected_score": 73.18,
+            "opponent_projected_score": 146.85,
+            "snapshot_date": "2026-12-14"
+          }
+        },
+        {
+          "week": 14,
+          "team_id": "9",
+          "opponent_id": "12",
+          "rivalry_week": true,
+          "source_week_marker": "*",
+          "in_progress": {
+            "score": 116.4,
+            "opponent_score": 99.05,
+            "projected_score": 124.83,
+            "opponent_projected_score": 115.82,
+            "snapshot_date": "2026-12-14"
+          }
         }
       ],
       "regular_season_weeks": [
@@ -14950,7 +15040,8 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "status": "in_progress",
       "yahoo_league_id": 941396,
@@ -15207,131 +15298,132 @@
         "Final Weeks 1–9 box scores supplied November 10, 2026. All 108 team totals verified; FLEX tracked separately. Older roster and activity snapshots are not current.",
         "Week 10 and 11 final team scores supplied November 30, 2026; all 12 records match Yahoo through Week 11. Player box scores remain complete through Week 9. Team names mapped by stable Yahoo team IDs.",
         "All six Week 12 results and 12 starting lineups supplied December 2, 2026. Starter coverage includes Weeks 1–9 and 12. All 12 records match Yahoo after Week 12.",
-        "Yahoo transaction log supplied December 2, 2026. It lists 23 completed and 2 vetoed trades dated September 22–December 1."
+        "Yahoo transaction log supplied December 2, 2026. It lists 23 completed and 2 vetoed trades dated September 22–December 1.",
+        "All six Week 13 final team scores and Yahoo display ranks supplied December 14, 2026. All 12 records match Yahoo after Week 13. Week 14 remains on the schedule."
       ],
       "standings_snapshot": {
-        "through_week": 12,
-        "supplied_date": "2026-12-02",
+        "through_week": 13,
+        "supplied_date": "2026-12-14",
         "teams": [
           {
             "team_id": "1",
             "manager": "Craig",
-            "wins": 5,
+            "wins": 6,
             "losses": 7,
             "ties": 0,
-            "pf": 1460.35,
-            "pa": 1506.05,
-            "yahoo_rank": 9
+            "pf": 1586.05,
+            "pa": 1603.45,
+            "yahoo_rank": 8
           },
           {
             "team_id": "2",
             "manager": "Michael",
-            "wins": 6,
+            "wins": 7,
             "losses": 6,
             "ties": 0,
-            "pf": 1514.95,
-            "pa": 1431.75,
-            "yahoo_rank": 6
+            "pf": 1608.25,
+            "pa": 1524.35,
+            "yahoo_rank": 4
           },
           {
             "team_id": "3",
             "manager": "Ed",
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "pf": 1527.3,
-            "pa": 1312.9,
-            "yahoo_rank": 4
+            "pf": 1599.65,
+            "pa": 1424.35,
+            "yahoo_rank": 5
           },
           {
             "team_id": "4",
             "manager": "Frank",
             "wins": 4,
-            "losses": 8,
+            "losses": 9,
             "ties": 0,
-            "pf": 1255.5,
-            "pa": 1357.3,
+            "pf": 1341.65,
+            "pa": 1489.7,
             "yahoo_rank": 10
           },
           {
             "team_id": "5",
             "manager": "Josh",
             "wins": 9,
-            "losses": 3,
+            "losses": 4,
             "ties": 0,
-            "pf": 1451.9,
-            "pa": 1400.3,
+            "pf": 1571.8,
+            "pa": 1526.1,
             "yahoo_rank": 2
           },
           {
             "team_id": "6",
             "manager": "Dave",
-            "wins": 2,
+            "wins": 3,
             "losses": 10,
             "ties": 0,
-            "pf": 1165.4,
-            "pa": 1469.7,
+            "pf": 1297.8,
+            "pa": 1555.85,
             "yahoo_rank": 12
           },
           {
             "team_id": "7",
             "manager": "Paul",
             "wins": 3,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "pf": 1297.3,
-            "pa": 1524.55,
+            "pf": 1394.7,
+            "pa": 1650.25,
             "yahoo_rank": 11
           },
           {
             "team_id": "8",
             "manager": "Ryan",
-            "wins": 7,
+            "wins": 8,
             "losses": 5,
             "ties": 0,
-            "pf": 1368.75,
-            "pa": 1436.6,
-            "yahoo_rank": 5
+            "pf": 1494.55,
+            "pa": 1556.5,
+            "yahoo_rank": 3
           },
           {
             "team_id": "9",
             "manager": "Mike",
-            "wins": 11,
+            "wins": 12,
             "losses": 1,
             "ties": 0,
-            "pf": 1778.3,
-            "pa": 1395.15,
+            "pf": 1889.75,
+            "pa": 1467.5,
             "yahoo_rank": 1
           },
           {
             "team_id": "10",
             "manager": "Nick",
             "wins": 7,
-            "losses": 5,
+            "losses": 6,
             "ties": 0,
-            "pf": 1480.2,
-            "pa": 1481.0,
-            "yahoo_rank": 3
+            "pf": 1591.2,
+            "pa": 1627.4,
+            "yahoo_rank": 6
           },
           {
             "team_id": "11",
             "manager": "Bruce",
-            "wins": 6,
+            "wins": 7,
             "losses": 6,
             "ties": 0,
-            "pf": 1360.55,
-            "pa": 1330.8,
+            "pf": 1506.95,
+            "pa": 1441.8,
             "yahoo_rank": 7
           },
           {
             "team_id": "12",
             "manager": "Mark",
             "wins": 5,
-            "losses": 7,
+            "losses": 8,
             "ties": 0,
-            "pf": 1474.0,
-            "pa": 1488.4,
-            "yahoo_rank": 8
+            "pf": 1566.6,
+            "pa": 1581.7,
+            "yahoo_rank": 9
           }
         ],
         "points_source": "Calculated from saved matchup results"
@@ -24520,5 +24612,5 @@
     "website_update_mode": "on_request",
     "note": "Record incoming schedules quickly; deploy accumulated website updates only when the user asks to update the site."
   },
-  "updated_at": "2026-12-02"
+  "updated_at": "2026-12-14"
 }

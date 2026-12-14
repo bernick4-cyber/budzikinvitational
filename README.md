@@ -28,18 +28,18 @@ Do not edit only the embedded data in `index.html`; `history.json` is the editab
 
 ## Data snapshot and behavior
 
-Current season: 2026, final team results through Week 12 (72 matchups). The 120 starter box scores cover Weeks 1–9 and 12. All 12 Week 12 records match the supplied Yahoo records. The original archive for 2015–2025 is preserved.
+Current season: 2026, final team results through Week 13 (78 matchups). The 120 starter box scores cover Weeks 1–9 and 12. All 12 Week 13 records match the supplied Yahoo records. The original archive for 2015–2025 is preserved.
 
 New pages:
 - Points by position: weekly averages or totals, week-range filters, sorting, team weekly detail, player detail, and CSV export. FLEX is separate from RB, WR and TE. WR combines the two WR slots; FLEX combines both FLEX slots.
 - Trade analyzer: compare best legal starting lineups before and after multi-player deals. Initial pools use the latest supplied starters. Add bench players or replacements and edit expected PPG before judging a trade. Historical observed starter averages include zero scores and are not forward projections. It does not assume full current roster ownership from old roster snapshots.
 - 2026 trade log: both sides of each deal, with team and status filters. Each completed trade counts once for each participating team.
-- Playoff simulator: pick winners for the remaining Weeks 13–14 matchups and see the resulting playoff field.
+- Playoff simulator: pick winners for the remaining Week 14 matchups and see the resulting playoff field.
 - Scenario generator: selected team/goal, exhaustive win/loss paths affecting a division, and an illustrative successful finish with downloadable full results. Exact path counts are not probabilities and ignore score locks. Future PF resolves record ties in the Monte Carlo simulation.
 
 Saved qualification rules: three division winners plus three wild cards; top two division winners get byes. Overall record, then total season PF, determines standing. The championship simulation assumes Weeks 15–17, single-week rounds and reseeding; confirm this bracket assumption against league settings. Exact record-and-PF ties use stable manager ordering only as a computational fallback, not a confirmed Yahoo rule.
 
-The Scenario generator uses each team's Weeks 1–12 mean, observed scoring variability shrunk toward a 30-point standard deviation, and uncertainty in team strength. It has no live injury updates, player projections, or NFL bye modeling. Finite-run 0% and 100% are not mathematical elimination or clinch proofs.
+The Scenario generator uses each team's mean through the latest completed week, observed scoring variability shrunk toward a 30-point standard deviation, and uncertainty in team strength. It has no live injury updates, player projections, or NFL bye modeling. Finite-run 0% and 100% are not mathematical elimination or clinch proofs.
 
 The separate older Playoff predictions page remains available with its original historical-variability model; its estimates can differ from the new configurable simulator.
 
@@ -55,6 +55,6 @@ Use `app.py` as the main file and upload `requirements.txt` plus the website ass
 
 ## December 2 update
 
-All final results through Week 12 are saved. Renames preserve Yahoo identity: team 5 is Dancing Doodles (Josh), team 9 is The Downfall (Mike), and team 8 is Barking Bulldawgs (Ryan). Older names are retained as aliases in the data. There are 12 matchups left in Weeks 13–14. Standings, overall scoring, power rankings and both playoff models use all supplied finals. Position analysis and trade player samples use Weeks 1–9 and 12. The 2026 trade log includes both sides of 23 completed and two vetoed deals, dated September 22 through December 1.
+All final results through Week 13 are saved. Renames preserve Yahoo identity: team 5 is Dancing Doodles (Josh), team 9 is The Downfall (Mike), and team 8 is Barking Bulldawgs (Ryan). Older names are retained as aliases in the data. Week 14 has six matchups with an in-progress Yahoo score and projection snapshot from December 14. These matchups enter the standings once final scores are supplied. Standings, overall scoring, power rankings and both playoff models use all supplied finals. Position analysis and trade player samples use Weeks 1–9 and 12. The 2026 trade log includes both sides of 23 completed and two vetoed deals, dated September 22 through December 1.
 
 The current Yahoo playoff settings remain unverified. Saved rules and championship assumptions are labeled in the simulator and scenario generator. No new Yahoo-rule claims were inferred from the matchup results.
