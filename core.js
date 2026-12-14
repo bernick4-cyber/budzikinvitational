@@ -169,6 +169,35 @@ export function completeRegularWeeks(archive, season) {
  for(const g of filterGames(archive,{season,phase:'regular_season'})){if(!weeks.has(g.week))weeks.set(g.week,[]);weeks.get(g.week).push(g);}
  return new Map([...weeks].filter(([,gs])=>{const names=gs.flatMap(g=>[g.a.manager,g.b.manager]);return names.length===expected.size&&new Set(names).size===expected.size&&names.every(n=>expected.has(n));}));
 }
+export function leagueDues(archive, season) {
+ const rates = {buyIn: 175, perMove: 3, weeklyHigh: 20, divisionWin: 100};
+ const seasonData = archive.seasons[season];
+ const rows = standings(archive, season).map(team => {
+  const moves = Number.isSafeInteger(team.moves) && team.moves >= 0 ? team.moves : null;
+  return {...team, moves, moveFees: moves === null ? null : moves * rates.perMove, weeklyCredit: 0, divisionCredit: 0, projectedDivisionCredit: false};
+ });
+ const byId = new Map(rows.map(team => [team.id, team]));
+ const weekly = [...completeRegularWeeks(archive, season)].map(([week, games]) => {
+  const teams = games.flatMap(game => [game.a, game.b]);
+  const score = Math.max(...teams.map(team => team.score));
+  const leaders = teams.filter(team => team.score === score);
+  if (leaders.length === 1) byId.get(leaders[0].id).weeklyCredit += rates.weeklyHigh;
+  return {week, score, leaders, credit: leaders.length === 1 ? rates.weeklyHigh : null};
+ });
+ const gamesLeft = team => (seasonData.remaining_schedule || []).filter(game =>
+  String(game.team_id) === team.id || String(game.opponent_id) === team.id).length;
+ const hasFinalSeason = completeRegularWeeks(archive, season).size === seasonData.regular_season_weeks.length;
+ for (const division of new Set(rows.map(team => team.division))) {
+  const [leader, ...others] = rows.filter(team => team.division === division);
+  leader.divisionCredit = rates.divisionWin;
+  leader.projectedDivisionCredit = !hasFinalSeason && others.some(team =>
+   team.wins + team.ties / 2 + gamesLeft(team) >= leader.wins + leader.ties / 2);
+ }
+ for (const row of rows) {
+  row.netDues = row.moveFees === null ? null : rates.buyIn + row.moveFees - row.weeklyCredit - row.divisionCredit;
+ }
+ return {rates, rows, weekly};
+}
 export function seasonFinish(archive,season,manager){
  const s=archive.seasons[season];
  if(s.status==='in_progress')return 'In progress';

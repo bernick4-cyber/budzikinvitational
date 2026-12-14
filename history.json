@@ -13718,8 +13718,8 @@
           "team_id": "1",
           "manager": "Craig",
           "team_name": "The Ants Marching",
-          "moves": 5,
-          "waiver_priority": 6,
+          "moves": 12,
+          "waiver_priority": 5,
           "trades": 4,
           "division": "Division 1"
         },
@@ -13727,8 +13727,8 @@
           "team_id": "2",
           "manager": "Michael",
           "team_name": "Big Butler Bids",
-          "moves": 6,
-          "waiver_priority": 2,
+          "moves": 13,
+          "waiver_priority": 8,
           "trades": 3,
           "division": "Division 3"
         },
@@ -13736,8 +13736,8 @@
           "team_id": "3",
           "manager": "Ed",
           "team_name": "Fu¢ked Again",
-          "moves": 5,
-          "waiver_priority": 7,
+          "moves": 11,
+          "waiver_priority": 12,
           "trades": 7,
           "division": "Division 2"
         },
@@ -13745,8 +13745,8 @@
           "team_id": "4",
           "manager": "Frank",
           "team_name": "I Be Tuten",
-          "moves": 2,
-          "waiver_priority": 5,
+          "moves": 9,
+          "waiver_priority": 3,
           "trades": 2,
           "division": "Division 1"
         },
@@ -13754,8 +13754,8 @@
           "team_id": "5",
           "manager": "Josh",
           "team_name": "Dancing Doodles",
-          "moves": 8,
-          "waiver_priority": 3,
+          "moves": 27,
+          "waiver_priority": 10,
           "trades": 10,
           "division": "Division 3",
           "previous_team_names": [
@@ -13766,7 +13766,7 @@
           "team_id": "6",
           "manager": "Dave",
           "team_name": "Balls Deep",
-          "moves": 4,
+          "moves": 9,
           "waiver_priority": 1,
           "trades": 7,
           "division": "Division 2"
@@ -13775,8 +13775,8 @@
           "team_id": "7",
           "manager": "Paul",
           "team_name": "Space Dogs",
-          "moves": 15,
-          "waiver_priority": 10,
+          "moves": 24,
+          "waiver_priority": 2,
           "trades": 1,
           "division": "Division 3"
         },
@@ -13784,8 +13784,8 @@
           "team_id": "8",
           "manager": "Ryan",
           "team_name": "Barking Bulldawgs",
-          "moves": 7,
-          "waiver_priority": 11,
+          "moves": 20,
+          "waiver_priority": 9,
           "trades": 2,
           "division": "Division 2",
           "previous_team_names": [
@@ -13796,8 +13796,8 @@
           "team_id": "9",
           "manager": "Mike",
           "team_name": "The Downfall",
-          "moves": 4,
-          "waiver_priority": 9,
+          "moves": 16,
+          "waiver_priority": 11,
           "trades": 1,
           "division": "Division 1",
           "previous_team_names": [
@@ -13808,8 +13808,8 @@
           "team_id": "10",
           "manager": "Nick",
           "team_name": "Ricky Kicks",
-          "moves": 3,
-          "waiver_priority": 8,
+          "moves": 9,
+          "waiver_priority": 7,
           "trades": 1,
           "division": "Division 2"
         },
@@ -13817,8 +13817,8 @@
           "team_id": "11",
           "manager": "Bruce",
           "team_name": "The Storm",
-          "moves": 7,
-          "waiver_priority": 12,
+          "moves": 12,
+          "waiver_priority": 6,
           "trades": 2,
           "division": "Division 3"
         },
@@ -13826,7 +13826,7 @@
           "team_id": "12",
           "manager": "Mark",
           "team_name": "wacky waving arms",
-          "moves": 8,
+          "moves": 14,
           "waiver_priority": 4,
           "trades": 6,
           "division": "Division 1"
@@ -15299,7 +15299,8 @@
         "Week 10 and 11 final team scores supplied November 30, 2026; all 12 records match Yahoo through Week 11. Player box scores remain complete through Week 9. Team names mapped by stable Yahoo team IDs.",
         "All six Week 12 results and 12 starting lineups supplied December 2, 2026. Starter coverage includes Weeks 1–9 and 12. All 12 records match Yahoo after Week 12.",
         "Yahoo transaction log supplied December 2, 2026. It lists 23 completed and 2 vetoed trades dated September 22–December 1.",
-        "All six Week 13 final team scores and Yahoo display ranks supplied December 14, 2026. All 12 records match Yahoo after Week 13. Week 14 remains on the schedule."
+        "All six Week 13 final team scores and Yahoo display ranks supplied December 14, 2026. All 12 records match Yahoo after Week 13. Week 14 remains on the schedule.",
+        "Week 13 Yahoo standings supplied December 14, 2026. Move counts and waiver priority updated for all 12 teams."
       ],
       "standings_snapshot": {
         "through_week": 13,
@@ -15428,7 +15429,7 @@
         ],
         "points_source": "Calculated from saved matchup results"
       },
-      "activity_through_week": 6,
+      "activity_through_week": 13,
       "starter_box_scores": [
         {
           "team": "Phony Handshakes",
