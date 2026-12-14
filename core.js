@@ -174,14 +174,18 @@ export function leagueDues(archive, season) {
  const seasonData = archive.seasons[season];
  const rows = standings(archive, season).map(team => {
   const moves = Number.isSafeInteger(team.moves) && team.moves >= 0 ? team.moves : null;
-  return {...team, moves, moveFees: moves === null ? null : moves * rates.perMove, weeklyCredit: 0, divisionCredit: 0, projectedDivisionCredit: false};
+  return {...team, moves, moveFees: moves === null ? null : moves * rates.perMove, highScoreWeeks: 0, weeklyCredit: 0, divisionCredit: 0, projectedDivisionCredit: false};
  });
  const byId = new Map(rows.map(team => [team.id, team]));
  const weekly = [...completeRegularWeeks(archive, season)].map(([week, games]) => {
   const teams = games.flatMap(game => [game.a, game.b]);
   const score = Math.max(...teams.map(team => team.score));
   const leaders = teams.filter(team => team.score === score);
-  if (leaders.length === 1) byId.get(leaders[0].id).weeklyCredit += rates.weeklyHigh;
+  if (leaders.length === 1) {
+   const winner = byId.get(leaders[0].id);
+   winner.highScoreWeeks++;
+   winner.weeklyCredit += rates.weeklyHigh;
+  }
   return {week, score, leaders, credit: leaders.length === 1 ? rates.weeklyHigh : null};
  });
  const gamesLeft = team => (seasonData.remaining_schedule || []).filter(game =>

@@ -110,8 +110,8 @@ function duesView() {
   `<section class="metrics">${metric('Buy-in', money(rates.buyIn), 'Per team')}${metric('Move fee', money(rates.perMove), 'Per move')}${metric('Weekly high score', money(rates.weeklyHigh), 'Per completed week')}${metric('Division winner', money(rates.divisionWin), 'Per division')}</section>` +
   `<p class="notice">Move counts through Week ${movesWeek}. Weekly credits use saved final scores through Week ${pointsWeek}. Estimated dues include projected division credits where marked and are shown before payments.</p>` +
   `<section class="panel"><div class="panel-heading"><h2>Estimated dues by team</h2></div>${analysisTable(
-   ['Team', 'Buy-in', 'Moves', 'Move fees', 'High-score credits', 'Division credit', 'Estimated dues'],
-   balances.map(team => `<tr><td class="team-cell">${escape(team.team_name)}<small>${managerLink(team.manager)}</small></td><td class="num">${money(rates.buyIn)}</td><td class="num">${number(team.moves)}</td><td class="num">${money(team.moveFees)}</td><td class="num">${money(team.weeklyCredit)}</td><td class="num">${money(team.divisionCredit)}${team.projectedDivisionCredit ? '<small class="record-owner">Projected</small>' : ''}</td><td class="num record">${money(team.netDues)}</td></tr>`)
+   ['Team', 'Buy-in', 'Moves', 'Move fees', 'High-score weeks', 'High-score credits', 'Division credit', 'Estimated dues'],
+   balances.map(team => `<tr><td class="team-cell">${escape(team.team_name)}<small>${managerLink(team.manager)}</small></td><td class="num">${money(rates.buyIn)}</td><td class="num">${number(team.moves)}</td><td class="num">${money(team.moveFees)}</td><td class="num">${number(team.highScoreWeeks)}</td><td class="num">${money(team.weeklyCredit)}</td><td class="num">${money(team.divisionCredit)}${team.projectedDivisionCredit ? '<small class="record-owner">Projected</small>' : ''}</td><td class="num record">${money(team.netDues)}</td></tr>`)
   )}</section>` +
   `<section class="panel" style="margin-top:22px"><div class="panel-heading"><h2>Weekly high scores</h2></div>${analysisTable(
    ['Week', 'Team', 'Points', 'Credit'],

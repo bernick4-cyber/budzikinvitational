@@ -175,14 +175,18 @@ function leagueDues(archive, season) {
  const seasonData = archive.seasons[season];
  const rows = standings(archive, season).map(team => {
   const moves = Number.isSafeInteger(team.moves) && team.moves >= 0 ? team.moves : null;
-  return {...team, moves, moveFees: moves === null ? null : moves * rates.perMove, weeklyCredit: 0, divisionCredit: 0, projectedDivisionCredit: false};
+  return {...team, moves, moveFees: moves === null ? null : moves * rates.perMove, highScoreWeeks: 0, weeklyCredit: 0, divisionCredit: 0, projectedDivisionCredit: false};
  });
  const byId = new Map(rows.map(team => [team.id, team]));
  const weekly = [...completeRegularWeeks(archive, season)].map(([week, games]) => {
   const teams = games.flatMap(game => [game.a, game.b]);
   const score = Math.max(...teams.map(team => team.score));
   const leaders = teams.filter(team => team.score === score);
-  if (leaders.length === 1) byId.get(leaders[0].id).weeklyCredit += rates.weeklyHigh;
+  if (leaders.length === 1) {
+   const winner = byId.get(leaders[0].id);
+   winner.highScoreWeeks++;
+   winner.weeklyCredit += rates.weeklyHigh;
+  }
   return {week, score, leaders, credit: leaders.length === 1 ? rates.weeklyHigh : null};
  });
  const gamesLeft = team => (seasonData.remaining_schedule || []).filter(game =>
@@ -584,8 +588,8 @@ function duesView() {
   `<section class="metrics">${metric('Buy-in', money(rates.buyIn), 'Per team')}${metric('Move fee', money(rates.perMove), 'Per move')}${metric('Weekly high score', money(rates.weeklyHigh), 'Per completed week')}${metric('Division winner', money(rates.divisionWin), 'Per division')}</section>` +
   `<p class="notice">Move counts through Week ${movesWeek}. Weekly credits use saved final scores through Week ${pointsWeek}. Estimated dues include projected division credits where marked and are shown before payments.</p>` +
   `<section class="panel"><div class="panel-heading"><h2>Estimated dues by team</h2></div>${analysisTable(
-   ['Team', 'Buy-in', 'Moves', 'Move fees', 'High-score credits', 'Division credit', 'Estimated dues'],
-   balances.map(team => `<tr><td class="team-cell">${escape(team.team_name)}<small>${managerLink(team.manager)}</small></td><td class="num">${money(rates.buyIn)}</td><td class="num">${number(team.moves)}</td><td class="num">${money(team.moveFees)}</td><td class="num">${money(team.weeklyCredit)}</td><td class="num">${money(team.divisionCredit)}${team.projectedDivisionCredit ? '<small class="record-owner">Projected</small>' : ''}</td><td class="num record">${money(team.netDues)}</td></tr>`)
+   ['Team', 'Buy-in', 'Moves', 'Move fees', 'High-score weeks', 'High-score credits', 'Division credit', 'Estimated dues'],
+   balances.map(team => `<tr><td class="team-cell">${escape(team.team_name)}<small>${managerLink(team.manager)}</small></td><td class="num">${money(rates.buyIn)}</td><td class="num">${number(team.moves)}</td><td class="num">${money(team.moveFees)}</td><td class="num">${number(team.highScoreWeeks)}</td><td class="num">${money(team.weeklyCredit)}</td><td class="num">${money(team.divisionCredit)}${team.projectedDivisionCredit ? '<small class="record-owner">Projected</small>' : ''}</td><td class="num record">${money(team.netDues)}</td></tr>`)
   )}</section>` +
   `<section class="panel" style="margin-top:22px"><div class="panel-heading"><h2>Weekly high scores</h2></div>${analysisTable(
    ['Week', 'Team', 'Points', 'Credit'],
