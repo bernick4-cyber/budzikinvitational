@@ -202,6 +202,20 @@ export function leagueDues(archive, season) {
  }
  return {rates, rows, weekly};
 }
+export function leaguePot(archive, season) {
+ const {rates, rows, weekly} = leagueDues(archive, season);
+ const buyIns = rows.length * rates.buyIn;
+ const knownPickupMoney = rows.reduce((sum, team) => sum + (team.moveFees ?? 0), 0);
+ const completeMoves = rows.every(team => team.moveFees !== null);
+ const divisionPrizes = rows.filter(team => team.divisionCredit > 0).length * rates.divisionWin;
+ const weeklyPrizes = weekly.reduce((sum, week) => sum + (week.credit ?? 0), 0);
+ const totalWeeks = archive.seasons[season].regular_season_weeks.length;
+ const weeklyPrizeBudget = totalWeeks * rates.weeklyHigh;
+ const championshipPot = buyIns - divisionPrizes - weeklyPrizeBudget;
+ const firstPrize = Math.round(championshipPot * 80) / 100;
+ return {buyIns, knownPickupMoney, completeMoves, divisionPrizes, weeklyPrizes, weeklyPrizeBudget,
+         totalWeeks, championshipPot, firstPrize, secondPrize: championshipPot - firstPrize};
+}
 export function seasonFinish(archive,season,manager){
  const s=archive.seasons[season];
  if(s.status==='in_progress')return 'In progress';
