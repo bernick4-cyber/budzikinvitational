@@ -310,12 +310,32 @@ function divisionPaths(archive,manager) {
  return {groups,schedule,current,ownGames,manager,division:current[target].division};
 }
 
-// Deterministic win/loss picker. Future scores are never generated.
+// Add available scoreboard points for picked games without generating scores.
 function winnerScenario(archive,picks={}) {
  const season=archive.seasons['2026'];
  const rows=season.teams.map(t=>{let wins=0,losses=0,ties=0,pf=0;for(const g of archive.games.filter(g=>g.season==='2026'&&g.phase==='regular_season')){if(g.a.manager!==t.manager&&g.b.manager!==t.manager)continue;const [x,y]=g.a.manager===t.manager?[g.a.score,g.b.score]:[g.b.score,g.a.score];wins+=x>y;losses+=x<y;ties+=x===y;pf+=x;}return {...t,wins,losses,ties,pf,pickedWins:0,pickedLosses:0,unpicked:0};});
  const byId=new Map(rows.map(t=>[String(t.team_id),t]));let selected=0;
- for(const g of remainingGames(season)){const key=fixtureKey(g),a=byId.get(String(g.team_id)),b=byId.get(String(g.opponent_id)),winner=picks[key];if(winner===undefined||winner===''){a.unpicked++;b.unpicked++;continue;}if(![String(g.team_id),String(g.opponent_id)].includes(String(winner)))throw new Error('Winner must be one of the matchup teams.');const win=byId.get(String(winner)),lose=win===a?b:a;win.wins++;win.pickedWins++;lose.losses++;lose.pickedLosses++;selected++;}
+ for (const game of remainingGames(season)) {
+  const aId = String(game.team_id), bId = String(game.opponent_id);
+  const a = byId.get(aId), b = byId.get(bId), winner = picks[fixtureKey(game)];
+  if (winner === undefined || winner === '') {
+   a.unpicked++;
+   b.unpicked++;
+   continue;
+  }
+  if (![aId, bId].includes(String(winner))) throw new Error('Winner must be one of the matchup teams.');
+  const win = String(winner) === aId ? a : b, lose = win === a ? b : a;
+  win.wins++;
+  win.pickedWins++;
+  lose.losses++;
+  lose.pickedLosses++;
+  const scores = game.in_progress;
+  if (Number.isFinite(scores?.score) && Number.isFinite(scores.opponent_score)) {
+   a.pf = Math.round((a.pf + scores.score) * 100) / 100;
+   b.pf = Math.round((b.pf + scores.opponent_score) * 100) / 100;
+  }
+  selected++;
+ }
  const seeds=finalSeeds(rows),seedMap=new Map(seeds.map((t,i)=>[t.manager,i+1]));
  const cmp=(a,b)=>(b.wins+.5*b.ties)-(a.wins+.5*a.ties)||b.pf-a.pf||a.manager.localeCompare(b.manager);
  return {rows:rows.map(t=>({...t,seed:seedMap.get(t.manager)||null})).sort(cmp),seeds,selected,total:season.remaining_schedule.length,complete:selected===season.remaining_schedule.length};
@@ -386,10 +406,10 @@ function simulatorView(){
  const berth=(t,i)=>i<2?'Division winner · BYE':i===2?'Division winner':'Wild card';
  return heading('PLAYOFF SIMULATOR','Pick the winners. See who gets in.',`Weeks ${currentWeek()+1}–14 · Choose wins and losses. The playoff field updates immediately.`,false)+
  `<div class="filters"><button class="primary" data-lab-action="random-winners">Randomize all games</button><button class="secondary" data-lab-action="fill-winners">Fill undecided games</button><button class="secondary" data-lab-action="clear-winners">Clear picks</button><span class="count" role="status">${result.selected} of ${result.total} games picked</span></div>`+
- `<div class="notice"><strong>${result.complete?'All games picked — your projected playoff field is below.':`Pick the remaining ${result.total-result.selected} games for a complete finish.`}</strong> ${result.complete?'':'Unpicked games are left out of the records below; this field is provisional.'} Tied records use <strong>current points-for</strong> as the tiebreaker; future points are not projected. Uses your saved division/wild-card rules, pending Yahoo settings confirmation.</div>`+
+ `<div class="notice"><strong>${result.complete?'All games picked — your projected playoff field is below.':`Pick the remaining ${result.total-result.selected} games for a complete finish.`}</strong> ${result.complete?'':'Unpicked games are left out of the records below; this field is provisional.'} Tied records use <strong>season Points For</strong>. For picked games, the simulator adds points from the latest saved scoreboard when available. These seeds are provisional until the games are final.</div>`+
  `<section class="panel"><div class="panel-heading"><div><h2>${result.complete?'Who gets in':'Who gets in so far'}</h2><p>Three division winners + three wild cards. The top two division winners get byes.</p></div></div>${analysisTable(['Seed','Team','Record','Playoff spot'],result.seeds.map((t,i)=>`<tr><td>${i+1}</td><td class="team-cell">${escape(t.team_name)}<small>${escape(t.manager)}</small></td><td>${t.wins}–${t.losses}–${t.ties}</td><td>${berth(t,i)}</td></tr>`))}</section>`+
  [...new Set(remainingGames(s).map(g=>g.week))].map(week=>`<section class="panel"><div class="panel-heading"><h2>Week ${week}</h2></div><div class="winner-games">${remainingGames(s).filter(g=>g.week===week).map(g=>{const a=byId.get(String(g.team_id)),b=byId.get(String(g.opponent_id)),key=fixtureKey(g),pick=winnerPicks[key];return `<div class="winner-game"><button class="winner-pick ${pick===String(a.team_id)?'selected':''}" aria-pressed="${pick===String(a.team_id)}" data-winner-game="${key}" data-winner-id="${a.team_id}"><strong>${escape(a.team_name)}</strong><small>${escape(a.manager)}${pick===String(a.team_id)?' · WIN':pick?' · LOSS':''}</small></button><span class="winner-vs">vs</span><button class="winner-pick ${pick===String(b.team_id)?'selected':''}" aria-pressed="${pick===String(b.team_id)}" data-winner-game="${key}" data-winner-id="${b.team_id}"><strong>${escape(b.team_name)}</strong><small>${escape(b.manager)}${pick===String(b.team_id)?' · WIN':pick?' · LOSS':''}</small></button></div>`;}).join('')}</div></section>`).join('')+
- `<section class="panel"><div class="panel-heading"><div><h2>All teams after your picks</h2><p>Selected wins and losses are added to the Week ${currentWeek()} records. Click a selected winner again to clear that game.</p></div></div>${analysisTable(['Team','Division','Record','Games left to pick','Result'],result.rows.map(t=>`<tr><td class="team-cell">${escape(t.team_name)}<small>${escape(t.manager)}</small></td><td>${escape(t.division)}</td><td>${t.wins}–${t.losses}–${t.ties}</td><td>${t.unpicked}</td><td>${t.seed?t.seed<=2?'IN · BYE':`IN · Seed ${t.seed}`:result.complete?'OUT':'Outside current field'}</td></tr>`))}</section>`;
+ `<section class="panel"><div class="panel-heading"><div><h2>All teams after your picks</h2><p>Selected wins and losses are added to the Week ${currentWeek()} records. Click a selected winner again to clear that game.</p></div></div>${analysisTable(['Team','Division','Record','Season PF','Games left to pick','Result'],result.rows.map(t=>`<tr><td class="team-cell">${escape(t.team_name)}<small>${escape(t.manager)}</small></td><td>${escape(t.division)}</td><td>${t.wins}–${t.losses}–${t.ties}</td><td class="num">${t.pf.toFixed(2)}</td><td>${t.unpicked}</td><td>${t.seed?t.seed<=2?'IN · BYE':`IN · Seed ${t.seed}`:result.complete?'OUT':'Outside current field'}</td></tr>`))}</section>`;
 }
 function scenariosView(){if(!lab.result)runLab();const r=lab.result,key=lab.target;if(!lab.pathCache[key])lab.pathCache[key]=divisionPaths(archive,lab.target);const path=lab.pathCache[key],ex=r.example,target=r.rows.find(t=>t.manager===lab.target),goalLabel={division:'win the division',playoffs:'make the playoffs',bye:'earn a bye',champion:'win the championship'}[lab.goal];
  return heading('SCENARIO GENERATOR','What needs to happen?', 'Choose a team and a goal. Paths use saved league rules, pending verification against current Yahoo settings.',false)+
