@@ -599,6 +599,7 @@ function duesView() {
  const money = value => value === null ? '—' : usd.format(value);
  const balances = [...rows].sort((a, b) => (b.netDues ?? -Infinity) - (a.netDues ?? -Infinity) || a.manager.localeCompare(b.manager));
  return heading(season, 'League dues', 'Buy-in + move fees − weekly high-score credits − division credits.', false) +
+  '<p><a class="text-button" href="#view=pot">Jump to pot split ↓</a></p>' +
   `<section class="metrics">${metric('Buy-in', money(rates.buyIn), 'Per team')}${metric('Move fee', money(rates.perMove), 'Per move')}${metric('Weekly high score', money(rates.weeklyHigh), 'Per completed week')}${metric('Division winner', money(rates.divisionWin), 'Per division')}</section>` +
   `<p class="notice">Move counts through Week ${movesWeek}. Weekly credits use saved final scores through Week ${pointsWeek}. Estimated dues include projected division credits where marked and are shown before payments.</p>` +
   `<section class="panel"><div class="panel-heading"><h2>Estimated dues by team</h2></div>${analysisTable(
@@ -608,9 +609,9 @@ function duesView() {
   `<section class="panel" style="margin-top:22px"><div class="panel-heading"><h2>Weekly high scores</h2></div>${analysisTable(
    ['Week', 'Team', 'Points', 'Credit'],
    weekly.map(({week, leaders, score, credit}) => `<tr><td>${week}</td><td>${leaders.map(team => escape(team.team_name)).join(', ')}</td><td class="num">${number(score)}</td><td class="num">${credit === null ? 'Tie · pending' : money(credit)}</td></tr>`)
-  )}</section>`;
+  )}</section>` + potSection();
 }
-function potView() {
+function potSection() {
  const season = '2026';
  const pot = leaguePot(archive, season);
  const movesWeek = archive.seasons[season].activity_through_week;
@@ -627,7 +628,7 @@ function potView() {
   [`Weekly high-score prizes reserved for ${pot.totalWeeks} regular-season weeks`, -pot.weeklyPrizeBudget],
   ['Championship pot', pot.championshipPot],
  ];
- return heading(season, 'Pot split', 'All-Star Game and championship payouts.', false) +
+ return '<section id="pot-split" aria-labelledby="pot-split-title" style="margin-top:22px"><div class="panel-heading"><h2 id="pot-split-title">Pot split</h2></div>' +
   `<p class="notice">The 80/20 split is provisional. Pickup fees use saved moves through Week ${movesWeek}.${pot.completeMoves ? '' : ' Some teams are missing move counts.'}</p>` +
   `<section class="panel"><div class="panel-heading"><h2>Estimated payouts</h2></div>${analysisTable(
    ['Recipient', 'Share', 'Payout'],
@@ -636,7 +637,7 @@ function potView() {
   `<section class="panel" style="margin-top:22px"><div class="panel-heading"><div><h2>Championship pot breakdown</h2><p>${money(pot.weeklyPrizes)} in weekly high-score credits earned so far out of ${money(pot.weeklyPrizeBudget)} reserved.</p></div></div>${analysisTable(
    ['Item', 'Amount'],
    funding.map(([item, amount]) => `<tr><td>${escape(item)}</td><td class="num">${money(amount)}</td></tr>`)
-  )}</section>`;
+  )}</section></section>`;
 }
 function inProgressMatchups(games, teams) {
   if (!games.length) return '';
@@ -808,12 +809,13 @@ function archiveView() {
 }
 function render() {
   const focus=document.activeElement?.id,position=document.activeElement?.selectionStart;
-  document.querySelectorAll('[data-view]').forEach(b=>{const active=b.dataset.view===(state.view==='profile'?'managers':state.view);b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+  document.querySelectorAll('[data-view]').forEach(b=>{const active=b.dataset.view===(state.view==='profile'?'managers':state.view==='pot'?'dues':state.view);b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   document.getElementById('season-buttons').innerHTML=Object.keys(archive.seasons).map(y=>`<button class="season-button ${state.season===y?'active':''}" data-select-season="${y}"${state.season===y?' aria-current="true"':''}>${y}<small>${archive.seasons[y].status==='in_progress'?`Through Week ${currentWeek()}`:filterGames(archive,{season:y,phase:'unconfirmed'}).length?'Phase unconfirmed':'Regular complete'}</small></button>`).join('');
-  content.innerHTML=({positions:slotView,trades:tradeView,tradeLog:tradeLogView,dues:duesView,pot:potView,simulator:simulatorView,scenarios:scenariosView,season:seasonView,matchups:matchupView,playoffs:playoffView,h2h:h2hView,records:recordsView,weeklyrecords:weeklyRecordsView,highlights:highlightsView,planner:plannerView,rivalries:rivalriesView,divisions:divisionsView,activity:activityView,predictions:predictionsView,power:powerView,managers:managerView,profile:profileView,archive:archiveView}[state.view])();
-  document.title=`${state.view==='positions'?'Points by position':state.view==='trades'?'Trade analyzer':state.view==='tradeLog'?'2026 trade log':state.view==='dues'?'League dues':state.view==='pot'?'Pot split':state.view==='simulator'?'Playoff simulator':state.view==='scenarios'?'Scenario generator':state.view==='profile'?state.profile:state.view==='h2h'?'Head to head':state.view==='power'?'Power rankings':state.view==='predictions'?'Playoff predictions':state.view==='activity'?'Moves & trades':state.view==='divisions'?'Division titles':state.view==='planner'?'2026 matchups':state.view==='rivalries'?'Rivalry leaderboard':state.view==='highlights'?'Game records':state.view==='weeklyrecords'?'Weekly season records':state.view==='records'?'All-time records':state.view==='managers'?'Managers':state.view==='archive'?'Archive notes':state.season} · Budzik Invitational`;
+  content.innerHTML=({positions:slotView,trades:tradeView,tradeLog:tradeLogView,dues:duesView,pot:duesView,simulator:simulatorView,scenarios:scenariosView,season:seasonView,matchups:matchupView,playoffs:playoffView,h2h:h2hView,records:recordsView,weeklyrecords:weeklyRecordsView,highlights:highlightsView,planner:plannerView,rivalries:rivalriesView,divisions:divisionsView,activity:activityView,predictions:predictionsView,power:powerView,managers:managerView,profile:profileView,archive:archiveView}[state.view])();
+  document.title=`${state.view==='positions'?'Points by position':state.view==='trades'?'Trade analyzer':state.view==='tradeLog'?'2026 trade log':['dues','pot'].includes(state.view)?'League dues':state.view==='simulator'?'Playoff simulator':state.view==='scenarios'?'Scenario generator':state.view==='profile'?state.profile:state.view==='h2h'?'Head to head':state.view==='power'?'Power rankings':state.view==='predictions'?'Playoff predictions':state.view==='activity'?'Moves & trades':state.view==='divisions'?'Division titles':state.view==='planner'?'2026 matchups':state.view==='rivalries'?'Rivalry leaderboard':state.view==='highlights'?'Game records':state.view==='weeklyrecords'?'Weekly season records':state.view==='records'?'All-time records':state.view==='managers'?'Managers':state.view==='archive'?'Archive notes':state.season} · Budzik Invitational`;
   if(focus==='alias-search'){const el=document.getElementById(focus);el?.focus();if(position!=null)el?.setSelectionRange(position,position);}
   else if(focus?.startsWith('filter-'))document.getElementById(focus)?.focus();
+  if(state.view==='pot')document.getElementById('pot-split')?.scrollIntoView();
 }
 function exportCsv(mode) {
   const games=mode==='h2h'?headToHead(archive,state.a,state.b,{season:state.scope,phase:state.phase}).games:filterGames(archive,{season:state.season,phase:state.phase,week:state.week,manager:state.manager});
